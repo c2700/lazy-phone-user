@@ -228,7 +228,6 @@
     Custom Intent Recvr
     Tasker Log Clear
     Profile Toggle Mgr
-    Toggle Profiles
     ======== Global Var Setters ========
     App Based Disable Dev Mode Flag
     App Based Enable Dev Mode Flag
@@ -270,7 +269,10 @@
     Net Unset
     No Root Screen Off Data Enabled
     ============ Map Set ============
-    Map Fg Flags (Un)Set
+    Map Fg Flags Unset
+    Map Routing
+    Map Net Flags (Un)Set
+    Map Fg Flags Set
     Map Bg Flags (Un)Set
     Map (Un)Set
     =========== Bluetooth Stuff ========
@@ -280,21 +282,21 @@
     Bluetooth Unset
     No Root Screen Off BT Disconnected
     ========= Battery Audios ==========
-    Shutdown Audio
+    Battery Audio Toggle
+    Phone Shutdown Audio
+    Power Plug Event
     Unplugged 1 Pcent Battery
     Unplugged 2 Pcent Battery
     Battery Audios
     Battery Full Audio
-    Battery Audio Toggle
-    Power Connected
-    Power Disconnected
     ============= Others =============
     Email Auto Sync (Un)Set
     Alarmy Call
     Alarmy Call Disable
+    Alarmy Call Disable Sms
     Gaming
     Sanitized URL share - Clipboard
-    Sanitized URL share - Autonotification
+    Sanitized URL Share - Autonotification
     Dev Mode Enable
     Dev Mode Disable
     Alarm Vol Auto Set
