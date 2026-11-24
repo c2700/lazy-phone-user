@@ -2,11 +2,10 @@
 	<Profile sr="prof11" ve="2">
 		<cdate>1792707107532</cdate>
 		<clp>true</clp>
-		<edate>1795137493626</edate>
+		<edate>1795488943639</edate>
 		<flags>8</flags>
 		<id>11</id>
 		<mid0>12</mid0>
-		<mid1>127</mid1>
 		<nme>Torch Flag - Light</nme>
 		<State sr="con0" ve="2">
 			<code>165</code>
@@ -23,9 +22,29 @@
 			<pin>true</pin>
 		</State>
 	</Profile>
+	<Profile sr="prof127" ve="2">
+		<cdate>1795404586208</cdate>
+		<clp>true</clp>
+		<edate>1795487808606</edate>
+		<flags>8</flags>
+		<id>127</id>
+		<mid0>289</mid0>
+		<nme>Torch Flag Unset</nme>
+		<State sr="con0" ve="2">
+			<code>165</code>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%PACTIVE</lhs>
+					<op>3</op>
+					<rhs>*Torch Flag*</rhs>
+				</Condition>
+			</ConditionList>
+		</State>
+	</Profile>
 	<Profile sr="prof143" ve="2">
 		<cdate>1792707107532</cdate>
-		<edate>1795137825495</edate>
+		<clp>true</clp>
+		<edate>1795452106945</edate>
 		<flags>8</flags>
 		<id>143</id>
 		<mid0>241</mid0>
@@ -40,22 +59,10 @@
 		<State sr="con2" ve="2">
 			<code>165</code>
 			<ConditionList sr="if">
-				<bool0>Or2</bool0>
-				<bool1>And</bool1>
 				<Condition sr="c0" ve="3">
 					<lhs>%DAY_PART</lhs>
 					<op>2</op>
 					<rhs>night</rhs>
-				</Condition>
-				<Condition sr="c1" ve="3">
-					<lhs>%LIGHT_PRESENT</lhs>
-					<op>2</op>
-					<rhs>no</rhs>
-				</Condition>
-				<Condition sr="c2" ve="3">
-					<lhs>%CAMERA_LOCK</lhs>
-					<op>2</op>
-					<rhs>false</rhs>
 				</Condition>
 			</ConditionList>
 		</State>
@@ -1003,6 +1010,7 @@ When
 		<edate>1795057815561</edate>
 		<flags>8</flags>
 		<id>162</id>
+		<limit>true</limit>
 		<mid0>94</mid0>
 		<mid1>93</mid1>
 		<nme>Gaming</nme>
@@ -1059,7 +1067,7 @@ When
 	<Profile sr="prof163" ve="2">
 		<cdate>1792707107490</cdate>
 		<clp>true</clp>
-		<edate>1795066276227</edate>
+		<edate>1795150688526</edate>
 		<flags>8</flags>
 		<id>163</id>
 		<mid0>136</mid0>
@@ -1885,6 +1893,7 @@ When
 		<edate>1794975962053</edate>
 		<flags>8</flags>
 		<id>175</id>
+		<limit>true</limit>
 		<mid0>59</mid0>
 		<mid1>36</mid1>
 		<nme>Wan Check Switch</nme>
@@ -1948,9 +1957,10 @@ When
 	<Profile sr="prof176" ve="2">
 		<cdate>1792707107506</cdate>
 		<clp>true</clp>
-		<edate>1794975953768</edate>
+		<edate>1795380080779</edate>
 		<flags>8</flags>
 		<id>176</id>
+		<limit>true</limit>
 		<mid0>101</mid0>
 		<mid1>55</mid1>
 		<nme>Ping Test</nme>
@@ -1996,7 +2006,7 @@ When
 	<Profile sr="prof186" ve="2">
 		<cdate>1792707107506</cdate>
 		<clp>true</clp>
-		<edate>1795066180168</edate>
+		<edate>1795150720412</edate>
 		<flags>8</flags>
 		<id>186</id>
 		<mid0>112</mid0>
@@ -2986,7 +2996,7 @@ Has Focus
 	<Profile sr="prof242" ve="2">
 		<cdate>1792707107532</cdate>
 		<clp>true</clp>
-		<edate>1794977657926</edate>
+		<edate>1795381388869</edate>
 		<flags>8</flags>
 		<id>242</id>
 		<mid0>135</mid0>
@@ -2998,7 +3008,7 @@ Has Focus
 	<Profile sr="prof244" ve="2">
 		<cdate>1792707107532</cdate>
 		<clp>true</clp>
-		<edate>1795031660007</edate>
+		<edate>1795404510642</edate>
 		<flags>8</flags>
 		<id>244</id>
 		<mid0>260</mid0>
@@ -3031,12 +3041,6 @@ Has Focus
 					<rhs>no</rhs>
 				</Condition>
 			</ConditionList>
-		</State>
-		<State sr="con1" ve="2">
-			<code>186</code>
-			<Int sr="arg0" val="1"/>
-			<Str sr="arg1" ve="3">flashlight_enabled</Str>
-			<Str sr="arg2" ve="3">0</Str>
 		</State>
 	</Profile>
 	<Profile sr="prof245" ve="2">
@@ -3100,7 +3104,7 @@ Has Focus
 	<Profile sr="prof247" ve="2">
 		<cdate>1792707107534</cdate>
 		<clp>true</clp>
-		<edate>1795110376560</edate>
+		<edate>1795381408032</edate>
 		<flags>24</flags>
 		<id>247</id>
 		<mid0>130</mid0>
@@ -3122,7 +3126,7 @@ Has Focus
 	<Profile sr="prof248" ve="2">
 		<cdate>1792707107534</cdate>
 		<clp>true</clp>
-		<edate>1794977656588</edate>
+		<edate>1795487000079</edate>
 		<flags>8</flags>
 		<id>248</id>
 		<mid0>132</mid0>
@@ -3150,10 +3154,9 @@ Has Focus
 	<Profile sr="prof250" ve="2">
 		<cdate>1792707107538</cdate>
 		<clp>true</clp>
-		<edate>1794975785400</edate>
+		<edate>1795487292146</edate>
 		<flags>8</flags>
 		<id>250</id>
-		<limit>true</limit>
 		<mid0>141</mid0>
 		<mid1>142</mid1>
 		<nme>Battery Audio Toggle</nme>
@@ -3207,10 +3210,9 @@ Has Focus
 	<Profile sr="prof251" ve="2">
 		<cdate>1792707107539</cdate>
 		<clp>true</clp>
-		<edate>1794975776065</edate>
+		<edate>1795381385367</edate>
 		<flags>8</flags>
 		<id>251</id>
-		<limit>true</limit>
 		<mid0>21</mid0>
 		<nme>Profile Toggle Mgr</nme>
 		<Event sr="con0" ve="2">
@@ -3540,10 +3542,42 @@ Text
 			<tm>30</tm>
 		</Time>
 	</Profile>
+	<Profile sr="prof290" ve="2">
+		<cdate>1792707107532</cdate>
+		<clp>true</clp>
+		<edate>1795300151864</edate>
+		<flags>8</flags>
+		<id>290</id>
+		<mid0>294</mid0>
+		<mid1>295</mid1>
+		<nme>Autobrightness - Flashlight</nme>
+		<State sr="con0" ve="2">
+			<code>165</code>
+			<ConditionList sr="if">
+				<bool0>And</bool0>
+				<Condition sr="c0" ve="3">
+					<lhs>%SCREEN</lhs>
+					<op>2</op>
+					<rhs>on</rhs>
+				</Condition>
+				<Condition sr="c1" ve="3">
+					<lhs>%PACTIVE</lhs>
+					<op>3</op>
+					<rhs>*Autobrightness - Light Lvl*</rhs>
+				</Condition>
+			</ConditionList>
+		</State>
+		<State sr="con1" ve="2">
+			<code>186</code>
+			<Int sr="arg0" val="1"/>
+			<Str sr="arg1" ve="3">flashlight_enabled</Str>
+			<Str sr="arg2" ve="3">1</Str>
+		</State>
+	</Profile>
 	<Profile sr="prof291" ve="2">
 		<cdate>1792707107532</cdate>
 		<clp>true</clp>
-		<edate>1795057891563</edate>
+		<edate>1795452125320</edate>
 		<flags>8</flags>
 		<id>291</id>
 		<mid0>292</mid0>
@@ -3569,7 +3603,7 @@ Text
 	<Profile sr="prof3" ve="2">
 		<cdate>1792707107506</cdate>
 		<clp>true</clp>
-		<edate>1794632401580</edate>
+		<edate>1795196090944</edate>
 		<flags>8</flags>
 		<id>3</id>
 		<mid0>4</mid0>
@@ -3619,7 +3653,7 @@ Text
 	<Profile sr="prof6" ve="2">
 		<cdate>1792707107532</cdate>
 		<clp>true</clp>
-		<edate>1795125303972</edate>
+		<edate>1795452162275</edate>
 		<flags>8</flags>
 		<id>6</id>
 		<mid0>8</mid0>
@@ -3630,6 +3664,7 @@ Text
 			<ConditionList sr="if">
 				<bool0>And</bool0>
 				<bool1>And</bool1>
+				<bool2>And</bool2>
 				<Condition sr="c0" ve="3">
 					<lhs>%LIGHT</lhs>
 					<op>7</op>
@@ -3645,6 +3680,11 @@ Text
 					<op>3</op>
 					<rhs>*Torch Toggle*</rhs>
 				</Condition>
+				<Condition sr="c3" ve="3">
+					<lhs>%TORCH</lhs>
+					<op>2</op>
+					<rhs>off</rhs>
+				</Condition>
 			</ConditionList>
 		</State>
 	</Profile>
@@ -3652,12 +3692,12 @@ Text
 		<cdate>1771276200203</cdate>
 		<id>a01beb86-ef05-4b14-ba9b-3bb33d85e8f5</id>
 		<name>Lazy User</name>
-		<pids>244,11,143,291,6,161,163,164,186,148,149,147,169,224,151,153,204,152,154,155,156,157,158,159,160,162,165,166,167,171,145,146,173,205,168,170,172,174,175,176,203,206,211,212,213,214,215,216,217,218,219,220,221,222,223,225,226,227,228,229,230,240,239,231,232,233,234,235,242,245,246,247,248,249,250,251,253,255,252,150,258,259,257,256,3,262,269</pids>
-		<tids>39,17,23,25,34,35,44,46,48,53,63,70,73,74,83,85,86,88,92,95,97,99,100,101,106,107,110,112,123,128,129,136,137,144,299,10,115,80,24,93,274,50,55,125,47,45,114,134,65,120,64,51,293,58,135,78,18,94,37,52,21,124,265,119,96,32,141,36,118,28,127,116,71,5,131,142,56,59,81,292,49,8,43,241,271,105,82,140,38,54,89,4,42,77,122,111,139,26,14,72,87,113,103,260,68,90,104,16,60,108,22,126,62,19,133,75,84,31,76,132,20,117,67,61,138,33,57,40,79,69,267,27,121,98,41,263,109,29,130,12,102,261,66,91</tids>
+		<pids>244,127,11,143,291,6,290,161,163,164,186,148,149,147,169,224,151,153,204,152,154,155,156,157,158,159,160,162,165,166,167,171,145,146,173,205,168,170,172,174,175,176,203,206,211,212,213,214,215,216,217,218,219,220,221,222,223,225,226,227,228,229,230,240,239,231,232,233,234,235,242,245,246,247,248,249,250,251,253,255,252,150,258,259,257,256,3,262,269</pids>
+		<tids>39,17,23,25,34,35,44,46,48,53,63,70,73,74,83,85,86,88,92,95,97,99,100,101,106,107,110,112,123,128,129,136,137,144,10,20,114,132,32,56,69,12,91,80,31,271,113,84,133,274,289,22,93,241,102,117,24,51,47,131,87,294,66,103,45,120,94,4,115,37,50,57,5,119,75,82,54,116,21,43,29,134,26,59,55,71,141,261,130,125,19,62,138,122,78,124,77,41,76,111,98,58,18,67,38,61,139,72,40,52,142,267,135,118,105,65,60,260,90,108,104,263,49,121,126,27,140,81,42,64,109,79,8,293,265,33,36,295,292,89,68,28,16,14,96</tids>
 	</Project>
 	<Task sr="task10">
 		<cdate>1794889059661</cdate>
-		<edate>1795110313086</edate>
+		<edate>1795403688768</edate>
 		<id>10</id>
 		<nme>Light Intensity</nme>
 		<pri>100</pri>
@@ -3682,35 +3722,6 @@ Text
 			<Int sr="arg6" val="1"/>
 		</Action>
 		<Action sr="act10" ve="7">
-			<code>547</code>
-			<Str sr="arg0" ve="3">%secondarycolor</Str>
-			<Str sr="arg1" ve="3">dark</Str>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-			<Int sr="arg4" val="0"/>
-			<Int sr="arg5" val="3"/>
-			<Int sr="arg6" val="1"/>
-			<ConditionList sr="if">
-				<bool0>And</bool0>
-				<bool1>And</bool1>
-				<Condition sr="c0" ve="3">
-					<lhs>%atcolorsecondary_d1</lhs>
-					<op>6</op>
-					<rhs>17</rhs>
-				</Condition>
-				<Condition sr="c1" ve="3">
-					<lhs>%atcolorsecondary_d2</lhs>
-					<op>6</op>
-					<rhs>17</rhs>
-				</Condition>
-				<Condition sr="c2" ve="3">
-					<lhs>%atcolorsecondary_d3</lhs>
-					<op>6</op>
-					<rhs>17</rhs>
-				</Condition>
-			</ConditionList>
-		</Action>
-		<Action sr="act11" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%tertiarycolor</Str>
 			<Str sr="arg1" ve="3">dark</Str>
@@ -3739,7 +3750,7 @@ Text
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act12" ve="7">
+		<Action sr="act11" ve="7">
 			<code>37</code>
 			<coll>true</coll>
 			<ConditionList sr="if">
@@ -3762,7 +3773,7 @@ Text
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act13" ve="7">
+		<Action sr="act12" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%LIGHT_PRESENT</Str>
 			<Str sr="arg1" ve="3">no</Str>
@@ -3772,7 +3783,7 @@ Text
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act14" ve="7">
+		<Action sr="act13" ve="7">
 			<code>559</code>
 			<on>false</on>
 			<Str sr="arg0" ve="3">No light</Str>
@@ -3784,10 +3795,10 @@ Text
 			<Int sr="arg6" val="0"/>
 			<Int sr="arg7" val="0"/>
 		</Action>
-		<Action sr="act15" ve="7">
+		<Action sr="act14" ve="7">
 			<code>43</code>
 		</Action>
-		<Action sr="act16" ve="7">
+		<Action sr="act15" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%LIGHT_PRESENT</Str>
 			<Str sr="arg1" ve="3">yes</Str>
@@ -3797,7 +3808,7 @@ Text
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act17" ve="7">
+		<Action sr="act16" ve="7">
 			<code>559</code>
 			<on>false</on>
 			<Str sr="arg0" ve="3">Good light</Str>
@@ -3809,8 +3820,50 @@ Text
 			<Int sr="arg6" val="0"/>
 			<Int sr="arg7" val="0"/>
 		</Action>
-		<Action sr="act18" ve="7">
+		<Action sr="act17" ve="7">
 			<code>38</code>
+		</Action>
+		<Action sr="act18" ve="7">
+			<code>377</code>
+			<on>false</on>
+			<Bundle sr="arg0">
+				<Vals sr="val">
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES>&lt;StringArray sr=""&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;%td_button
+Button
+The label of the button that was clicked&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;&lt;/StringArray&gt;</net.dinglisch.android.tasker.RELEVANT_VARIABLES>
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>[Ljava.lang.String;</net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>
+				</Vals>
+			</Bundle>
+			<Str sr="arg1" ve="3"/>
+			<Str sr="arg2" ve="3">%primarycolor
+%secondarycolor
+%tertiarycolor</Str>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Str sr="arg5" ve="3"/>
+			<Int sr="arg6" val="30"/>
+			<Int sr="arg7" val="0"/>
+			<Str sr="arg8" ve="3"/>
+			<Str sr="arg9" ve="3"/>
+		</Action>
+		<Action sr="act19" ve="7">
+			<code>548</code>
+			<Str sr="arg0" ve="3">%primarycolor %secondarycolor %tertiarycolor</Str>
+			<Int sr="arg1" val="0"/>
+			<Str sr="arg10" ve="3"/>
+			<Int sr="arg11" val="1"/>
+			<Int sr="arg12" val="0"/>
+			<Str sr="arg13" ve="3"/>
+			<Int sr="arg14" val="0"/>
+			<Str sr="arg15" ve="3"/>
+			<Int sr="arg2" val="0"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Str sr="arg5" ve="3"/>
+			<Str sr="arg6" ve="3"/>
+			<Str sr="arg7" ve="3"/>
+			<Str sr="arg8" ve="3"/>
+			<Int sr="arg9" val="1"/>
 		</Action>
 		<Action sr="act2" ve="7">
 			<code>877</code>
@@ -3896,11 +3949,11 @@ Only available if you select &amp;lt;b&amp;gt;Continue Task After Error&amp;lt;/
 			</ConditionList>
 		</Action>
 		<Action sr="act6" ve="7">
-			<code>406</code>
+			<code>410</code>
 			<Str sr="arg0" ve="3">%fpath</Str>
-			<Int sr="arg1" val="0"/>
+			<Str sr="arg1" ve="3">%null()</Str>
 			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="1"/>
+			<Int sr="arg3" val="0"/>
 		</Action>
 		<Action sr="act7" ve="7">
 			<code>129</code>
@@ -3921,13 +3974,6 @@ for (var i = 0; i &lt; keys.length; i++) {
 			<Int sr="arg3" val="45"/>
 		</Action>
 		<Action sr="act8" ve="7">
-			<code>410</code>
-			<Str sr="arg0" ve="3">%fpath</Str>
-			<Str sr="arg1" ve="3">%null()</Str>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-		</Action>
-		<Action sr="act9" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%primarycolor</Str>
 			<Str sr="arg1" ve="3">dark</Str>
@@ -3951,6 +3997,35 @@ for (var i = 0; i &lt; keys.length; i++) {
 				</Condition>
 				<Condition sr="c2" ve="3">
 					<lhs>%atcolorprimary_d3</lhs>
+					<op>6</op>
+					<rhs>17</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act9" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%secondarycolor</Str>
+			<Str sr="arg1" ve="3">dark</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+			<ConditionList sr="if">
+				<bool0>And</bool0>
+				<bool1>And</bool1>
+				<Condition sr="c0" ve="3">
+					<lhs>%atcolorsecondary_d1</lhs>
+					<op>6</op>
+					<rhs>17</rhs>
+				</Condition>
+				<Condition sr="c1" ve="3">
+					<lhs>%atcolorsecondary_d2</lhs>
+					<op>6</op>
+					<rhs>17</rhs>
+				</Condition>
+				<Condition sr="c2" ve="3">
+					<lhs>%atcolorsecondary_d3</lhs>
 					<op>6</op>
 					<rhs>17</rhs>
 				</Condition>
@@ -4224,7 +4299,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 	</Task>
 	<Task sr="task101">
 		<cdate>1771129901910</cdate>
-		<edate>1794975953768</edate>
+		<edate>1795365135264</edate>
 		<id>101</id>
 		<nme>Ping Test</nme>
 		<pri>100</pri>
@@ -5435,7 +5510,7 @@ Only available if you select &amp;lt;b&amp;gt;Continue Task After Error&amp;lt;/
 	</Task>
 	<Task sr="task112">
 		<cdate>1737079191529</cdate>
-		<edate>1795066180168</edate>
+		<edate>1795150720412</edate>
 		<id>112</id>
 		<nme>Enable Low Power Mode</nme>
 		<pri>6</pri>
@@ -5443,6 +5518,13 @@ Only available if you select &amp;lt;b&amp;gt;Continue Task After Error&amp;lt;/
 			<code>137</code>
 			<Int sr="arg0" val="0"/>
 			<Str sr="arg1" ve="3">Disable Low Power Mode</Str>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%PACTIVE</lhs>
+					<op>2</op>
+					<rhs>*Disable Low Power Mode*</rhs>
+				</Condition>
+			</ConditionList>
 		</Action>
 		<Action sr="act1" ve="7">
 			<code>822</code>
@@ -5638,6 +5720,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 		</Action>
 		<Action sr="act2" ve="7">
 			<code>130</code>
+			<on>false</on>
 			<Str sr="arg0" ve="3">Toggle Profiles</Str>
 			<Int sr="arg1">
 				<var>%priority</var>
@@ -5816,6 +5899,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 		</Action>
 		<Action sr="act26" ve="7">
 			<code>130</code>
+			<on>false</on>
 			<Str sr="arg0" ve="3">Toggle Profiles</Str>
 			<Int sr="arg1">
 				<var>%priority</var>
@@ -6349,10 +6433,20 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 	</Task>
 	<Task sr="task12">
 		<cdate>1794841085558</cdate>
-		<edate>1795110296090</edate>
+		<edate>1795488943639</edate>
 		<id>12</id>
 		<pri>100</pri>
 		<Action sr="act0" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%LIGHT_PRESENT</Str>
+			<Str sr="arg1" ve="3">no</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act1" ve="7">
 			<code>130</code>
 			<Str sr="arg0" ve="3">Light Intensity</Str>
 			<Int sr="arg1">
@@ -6360,7 +6454,7 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 			</Int>
 			<Int sr="arg10" val="1"/>
 			<Str sr="arg2" ve="3">/storage/emulated/0/Tasker/projects/Pics/light_pic.jpg</Str>
-			<Str sr="arg3" ve="3">front</Str>
+			<Str sr="arg3" ve="3">back</Str>
 			<Str sr="arg4" ve="3"/>
 			<Int sr="arg5" val="0"/>
 			<Int sr="arg6" val="0"/>
@@ -6934,29 +7028,6 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 			<Int sr="arg9" val="0"/>
 		</Action>
 	</Task>
-	<Task sr="task127">
-		<cdate>1794782189502</cdate>
-		<edate>1795054928750</edate>
-		<id>127</id>
-		<pri>100</pri>
-		<Action sr="act0" ve="7">
-			<code>547</code>
-			<Str sr="arg0" ve="3">%LIGHT_PRESENT</Str>
-			<Str sr="arg1" ve="3">yes</Str>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-			<Int sr="arg4" val="0"/>
-			<Int sr="arg5" val="3"/>
-			<Int sr="arg6" val="1"/>
-			<ConditionList sr="if">
-				<Condition sr="c0" ve="3">
-					<lhs>%PACTIVE</lhs>
-					<op>3</op>
-					<rhs>*Torch Flag - Normal Orientation*</rhs>
-				</Condition>
-			</ConditionList>
-		</Action>
-	</Task>
 	<Task sr="task128">
 		<cdate>1782635705328</cdate>
 		<edate>1794975254124</edate>
@@ -7077,7 +7148,7 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 	</Task>
 	<Task sr="task130">
 		<cdate>1782764756998</cdate>
-		<edate>1795110376560</edate>
+		<edate>1795381408032</edate>
 		<id>130</id>
 		<pri>100</pri>
 		<Action sr="act0" ve="7">
@@ -7398,7 +7469,7 @@ Percentage representing the measured battery state of health (remaining estimate
 	</Task>
 	<Task sr="task136">
 		<cdate>1737079191529</cdate>
-		<edate>1795066276227</edate>
+		<edate>1795150688526</edate>
 		<id>136</id>
 		<nme>Disable Low Power Mode</nme>
 		<pri>6</pri>
@@ -7406,6 +7477,13 @@ Percentage representing the measured battery state of health (remaining estimate
 			<code>137</code>
 			<Int sr="arg0" val="0"/>
 			<Str sr="arg1" ve="3">Enable Low Power Mode</Str>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%TRUN</lhs>
+					<op>2</op>
+					<rhs>*Enable Low Power Mode*</rhs>
+				</Condition>
+			</ConditionList>
 		</Action>
 		<Action sr="act1" ve="7">
 			<code>175</code>
@@ -7483,6 +7561,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 		</Action>
 		<Action sr="act3" ve="7">
 			<code>130</code>
+			<on>false</on>
 			<Str sr="arg0" ve="3">Toggle Profiles</Str>
 			<Int sr="arg1">
 				<var>%priority</var>
@@ -8041,7 +8120,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 	</Task>
 	<Task sr="task142">
 		<cdate>1783452867510</cdate>
-		<edate>1794935947965</edate>
+		<edate>1795487292146</edate>
 		<id>142</id>
 		<pri>100</pri>
 		<Action sr="act0" ve="7">
@@ -8058,7 +8137,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				<var>%priority</var>
 			</Int>
 			<Int sr="arg10" val="1"/>
-			<Str sr="arg2" ve="3">Power Plug Event,Phone Shutdown Audio,Unplugged 1 Pcent Battery,Unplugged 2 Pcent Battery,Battery Audios,Battery Full Audio Event</Str>
+			<Str sr="arg2" ve="3">Phone Shutdown Audio,Unplugged 1 Pcent Battery,Unplugged 2 Pcent Battery,Battery Audios,Battery Full Audio Event</Str>
 			<Str sr="arg3" ve="3">on</Str>
 			<Str sr="arg4" ve="3"/>
 			<Int sr="arg5" val="0"/>
@@ -8278,7 +8357,7 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 	</Task>
 	<Task sr="task19">
 		<cdate>1783861644378</cdate>
-		<edate>1794632350239</edate>
+		<edate>1795377544260</edate>
 		<id>19</id>
 		<pri>100</pri>
 		<Action sr="act0" ve="7">
@@ -8394,10 +8473,31 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 	</Task>
 	<Task sr="task21">
 		<cdate>1783876110817</cdate>
-		<edate>1794975776065</edate>
+		<edate>1795381385367</edate>
 		<id>21</id>
 		<pri>6</pri>
 		<Action sr="act0" ve="7">
+			<code>377</code>
+			<on>false</on>
+			<Bundle sr="arg0">
+				<Vals sr="val">
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES>&lt;StringArray sr=""&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;%td_button
+Button
+The label of the button that was clicked&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;&lt;/StringArray&gt;</net.dinglisch.android.tasker.RELEVANT_VARIABLES>
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>[Ljava.lang.String;</net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>
+				</Vals>
+			</Bundle>
+			<Str sr="arg1" ve="3"/>
+			<Str sr="arg2" ve="3">%evtprm2</Str>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Str sr="arg5" ve="3"/>
+			<Int sr="arg6" val="30"/>
+			<Int sr="arg7" val="0"/>
+			<Str sr="arg8" ve="3"/>
+			<Str sr="arg9" ve="3"/>
+		</Action>
+		<Action sr="act1" ve="7">
 			<code>549</code>
 			<Str sr="arg0" ve="3">%WAKE_UP_NUM</Str>
 			<Int sr="arg1" val="0"/>
@@ -8417,17 +8517,24 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act1" ve="7">
-			<code>547</code>
-			<Str sr="arg0" ve="3">%PROFILE_TOGGLE</Str>
-			<Str sr="arg1" ve="3">running</Str>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-			<Int sr="arg4" val="0"/>
-			<Int sr="arg5" val="3"/>
-			<Int sr="arg6" val="1"/>
-		</Action>
 		<Action sr="act10" ve="7">
+			<code>130</code>
+			<se>false</se>
+			<Str sr="arg0" ve="3">Toggle Profiles</Str>
+			<Int sr="arg1">
+				<var>%priority</var>
+			</Int>
+			<Int sr="arg10" val="1"/>
+			<Str sr="arg2" ve="3">Power Plug Event,Phone Shutdown Audio,Battery Audios,Battery Full Audio Event</Str>
+			<Str sr="arg3" ve="3">on</Str>
+			<Str sr="arg4" ve="3"/>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Str sr="arg7" ve="3"/>
+			<Int sr="arg8" val="0"/>
+			<Int sr="arg9" val="0"/>
+		</Action>
+		<Action sr="act11" ve="7">
 			<code>130</code>
 			<se>false</se>
 			<Str sr="arg0" ve="3">Toggle Profiles</Str>
@@ -8451,7 +8558,7 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act11" ve="7">
+		<Action sr="act12" ve="7">
 			<code>130</code>
 			<on>false</on>
 			<se>false</se>
@@ -8469,7 +8576,7 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 			<Int sr="arg8" val="0"/>
 			<Int sr="arg9" val="0"/>
 		</Action>
-		<Action sr="act12" ve="7">
+		<Action sr="act13" ve="7">
 			<code>43</code>
 			<ConditionList sr="if">
 				<Condition sr="c0" ve="3">
@@ -8479,7 +8586,7 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act13" ve="7">
+		<Action sr="act14" ve="7">
 			<code>130</code>
 			<se>false</se>
 			<Str sr="arg0" ve="3">Toggle Profiles</Str>
@@ -8496,7 +8603,7 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 			<Int sr="arg8" val="0"/>
 			<Int sr="arg9" val="0"/>
 		</Action>
-		<Action sr="act14" ve="7">
+		<Action sr="act15" ve="7">
 			<code>130</code>
 			<on>false</on>
 			<se>false</se>
@@ -8514,10 +8621,10 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 			<Int sr="arg8" val="0"/>
 			<Int sr="arg9" val="0"/>
 		</Action>
-		<Action sr="act15" ve="7">
+		<Action sr="act16" ve="7">
 			<code>38</code>
 		</Action>
-		<Action sr="act16" ve="7">
+		<Action sr="act17" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<label>Toggle Battery Audio profiles</label>
@@ -8529,7 +8636,7 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act17" ve="7">
+		<Action sr="act18" ve="7">
 			<code>130</code>
 			<se>false</se>
 			<Str sr="arg0" ve="3">Toggle Profiles</Str>
@@ -8546,7 +8653,7 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 			<Int sr="arg8" val="0"/>
 			<Int sr="arg9" val="0"/>
 		</Action>
-		<Action sr="act18" ve="7">
+		<Action sr="act19" ve="7">
 			<code>43</code>
 			<ConditionList sr="if">
 				<Condition sr="c0" ve="3">
@@ -8556,7 +8663,17 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act19" ve="7">
+		<Action sr="act2" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%PROFILE_TOGGLE</Str>
+			<Str sr="arg1" ve="3">running</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act20" ve="7">
 			<code>130</code>
 			<se>false</se>
 			<Str sr="arg0" ve="3">Toggle Profiles</Str>
@@ -8573,7 +8690,28 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 			<Int sr="arg8" val="0"/>
 			<Int sr="arg9" val="0"/>
 		</Action>
-		<Action sr="act2" ve="7">
+		<Action sr="act21" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act22" ve="7">
+			<code>30</code>
+			<Int sr="arg0" val="0"/>
+			<Int sr="arg1" val="2"/>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+		</Action>
+		<Action sr="act23" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%PROFILE_TOGGLE</Str>
+			<Str sr="arg1" ve="3">inactive</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act3" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<label>Disable Gaming if no root</label>
@@ -8591,28 +8729,7 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act20" ve="7">
-			<code>38</code>
-		</Action>
-		<Action sr="act21" ve="7">
-			<code>30</code>
-			<Int sr="arg0" val="0"/>
-			<Int sr="arg1" val="2"/>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-			<Int sr="arg4" val="0"/>
-		</Action>
-		<Action sr="act22" ve="7">
-			<code>547</code>
-			<Str sr="arg0" ve="3">%PROFILE_TOGGLE</Str>
-			<Str sr="arg1" ve="3">inactive</Str>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-			<Int sr="arg4" val="0"/>
-			<Int sr="arg5" val="3"/>
-			<Int sr="arg6" val="1"/>
-		</Action>
-		<Action sr="act3" ve="7">
+		<Action sr="act4" ve="7">
 			<code>123</code>
 			<label>check root</label>
 			<Str sr="arg0" ve="3">which su &amp;&gt;/dev/null &amp;&amp; echo "su" || echo "nosu"</Str>
@@ -8625,7 +8742,7 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 			<Int sr="arg7" val="0"/>
 			<Int sr="arg8" val="0"/>
 		</Action>
-		<Action sr="act4" ve="7">
+		<Action sr="act5" ve="7">
 			<code>30</code>
 			<Int sr="arg0">
 				<var>100</var>
@@ -8635,7 +8752,7 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 			<Int sr="arg3" val="0"/>
 			<Int sr="arg4" val="0"/>
 		</Action>
-		<Action sr="act5" ve="7">
+		<Action sr="act6" ve="7">
 			<code>159</code>
 			<Str sr="arg0" ve="3">Gaming</Str>
 			<Int sr="arg1" val="0"/>
@@ -8647,10 +8764,10 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act6" ve="7">
+		<Action sr="act7" ve="7">
 			<code>38</code>
 		</Action>
-		<Action sr="act7" ve="7">
+		<Action sr="act8" ve="7">
 			<code>130</code>
 			<label>Disable profiles meant for readability only</label>
 			<se>false</se>
@@ -8681,7 +8798,7 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act8" ve="7">
+		<Action sr="act9" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<label>Toggle Battery Audio profiles</label>
@@ -8698,23 +8815,6 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 					<rhs>*Battery Audio Toggle*</rhs>
 				</Condition>
 			</ConditionList>
-		</Action>
-		<Action sr="act9" ve="7">
-			<code>130</code>
-			<se>false</se>
-			<Str sr="arg0" ve="3">Toggle Profiles</Str>
-			<Int sr="arg1">
-				<var>%priority</var>
-			</Int>
-			<Int sr="arg10" val="1"/>
-			<Str sr="arg2" ve="3">Power Plug Event,Phone Shutdown Audio,Battery Audios,Battery Full Audio Event</Str>
-			<Str sr="arg3" ve="3">on</Str>
-			<Str sr="arg4" ve="3"/>
-			<Int sr="arg5" val="0"/>
-			<Int sr="arg6" val="0"/>
-			<Str sr="arg7" ve="3"/>
-			<Int sr="arg8" val="0"/>
-			<Int sr="arg9" val="0"/>
 		</Action>
 	</Task>
 	<Task sr="task22">
@@ -9189,7 +9289,7 @@ return String.join(",", pi.requestedPermissions).replaceAll("android\\.permissio
 	</Task>
 	<Task sr="task241">
 		<cdate>1794889165604</cdate>
-		<edate>1795110277546</edate>
+		<edate>1795452106945</edate>
 		<id>241</id>
 		<pri>100</pri>
 		<Action sr="act0" ve="7">
@@ -9381,7 +9481,7 @@ return String.join(",", pi.requestedPermissions).replaceAll("android\\.permissio
 	</Task>
 	<Task sr="task261">
 		<cdate>1794803102066</cdate>
-		<edate>1795031660006</edate>
+		<edate>1795404461843</edate>
 		<id>261</id>
 		<pri>100</pri>
 		<Action sr="act0" ve="7">
@@ -9863,6 +9963,21 @@ shell output - %output</Str>
 			<Int sr="arg9" val="0"/>
 		</Action>
 	</Task>
+	<Task sr="task289">
+		<cdate>1795404590495</cdate>
+		<edate>1795404650730</edate>
+		<id>289</id>
+		<Action sr="act0" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%LIGHT_PRESENT</Str>
+			<Str sr="arg1" ve="3">yes</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+	</Task>
 	<Task sr="task29">
 		<cdate>1783882727815</cdate>
 		<edate>1791982848763</edate>
@@ -9887,7 +10002,7 @@ shell output - %output</Str>
 	</Task>
 	<Task sr="task292">
 		<cdate>1794089989186</cdate>
-		<edate>1795056681019</edate>
+		<edate>1795452123451</edate>
 		<id>292</id>
 		<pri>6</pri>
 		<Action sr="act0" ve="7">
@@ -9902,7 +10017,7 @@ shell output - %output</Str>
 	</Task>
 	<Task sr="task293">
 		<cdate>1794803102066</cdate>
-		<edate>1795019201298</edate>
+		<edate>1795452125320</edate>
 		<id>293</id>
 		<pri>100</pri>
 		<Action sr="act0" ve="7">
@@ -9915,328 +10030,62 @@ shell output - %output</Str>
 			<Int sr="arg0" val="0"/>
 		</Action>
 	</Task>
-	<Task sr="task299">
-		<cdate>1794889059661</cdate>
-		<edate>1795053804756</edate>
-		<id>299</id>
-		<nme>Get Light From Img</nme>
+	<Task sr="task294">
+		<cdate>1794683804054</cdate>
+		<edate>1795057983162</edate>
+		<id>294</id>
 		<pri>100</pri>
 		<Action sr="act0" ve="7">
-			<code>547</code>
-			<on>false</on>
-			<Str sr="arg0" ve="3">%fpath</Str>
-			<Str sr="arg1" ve="3">/storage/emulated/0/Tasker/projects/Pics/ceiling_pic.jpg</Str>
+			<code>808</code>
+			<Int sr="arg0" val="1"/>
+		</Action>
+	</Task>
+	<Task sr="task295">
+		<cdate>1795058000125</cdate>
+		<edate>1795300151864</edate>
+		<id>295</id>
+		<Action sr="act0" ve="7">
+			<code>35</code>
+			<Int sr="arg0" val="0"/>
+			<Int sr="arg1" val="1"/>
 			<Int sr="arg2" val="0"/>
 			<Int sr="arg3" val="0"/>
 			<Int sr="arg4" val="0"/>
-			<Int sr="arg5" val="3"/>
-			<Int sr="arg6" val="1"/>
-		</Action>
-		<Action sr="act1" ve="7">
-			<code>1906260443</code>
-			<label>#020200 #000200 #030200</label>
-			<Bundle sr="arg0">
-				<Vals sr="val">
-					<com.twofortyfouram.locale.intent.extra.BLURB>Image: %par1
-Colors: true</com.twofortyfouram.locale.intent.extra.BLURB>
-					<com.twofortyfouram.locale.intent.extra.BLURB-type>java.lang.String</com.twofortyfouram.locale.intent.extra.BLURB-type>
-					<net.dinglisch.android.tasker.JSON_ENCODED_KEYS>parameters</net.dinglisch.android.tasker.JSON_ENCODED_KEYS>
-					<net.dinglisch.android.tasker.JSON_ENCODED_KEYS-type>java.lang.String</net.dinglisch.android.tasker.JSON_ENCODED_KEYS-type>
-					<net.dinglisch.android.tasker.RELEVANT_VARIABLES>&lt;StringArray sr=""&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;%atcolorprimary
-Primary Color
-The most visually representative color of the image&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES1&gt;%atcolorsecondary
-Secondary Color
-The second most preeminent color of the image&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES1&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES2&gt;%atcolortertiary
-Tertiary Color
-The third preeminent color of the image&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES2&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES3&gt;%err
-Error Code
-Only available if you select &amp;lt;b&amp;gt;Continue Task After Error&amp;lt;/b&amp;gt; and the action ends in error&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES3&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES4&gt;%errmsg
-Error Message
-Only available if you select &amp;lt;b&amp;gt;Continue Task After Error&amp;lt;/b&amp;gt; and the action ends in error&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES4&gt;&lt;/StringArray&gt;</net.dinglisch.android.tasker.RELEVANT_VARIABLES>
-					<net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>[Ljava.lang.String;</net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>
-					<net.dinglisch.android.tasker.extras.VARIABLE_REPLACE_KEYS>parameters plugininstanceid plugintypeid </net.dinglisch.android.tasker.extras.VARIABLE_REPLACE_KEYS>
-					<net.dinglisch.android.tasker.extras.VARIABLE_REPLACE_KEYS-type>java.lang.String</net.dinglisch.android.tasker.extras.VARIABLE_REPLACE_KEYS-type>
-					<net.dinglisch.android.tasker.subbundled>true</net.dinglisch.android.tasker.subbundled>
-					<net.dinglisch.android.tasker.subbundled-type>java.lang.Boolean</net.dinglisch.android.tasker.subbundled-type>
-					<parameters>{"inputImageColors":{"imageColorsFile":"%par1","shouldGetImageColors":true,"shouldGetImageDimensions":false},"inputMuzei":{},"inputWallpapersDirect":{},"generatedValues":{}}</parameters>
-					<parameters-type>java.lang.String</parameters-type>
-					<plugininstanceid>af7b2941-9c37-49dc-b53a-ef200b86fcf5</plugininstanceid>
-					<plugininstanceid-type>java.lang.String</plugininstanceid-type>
-					<plugintypeid>com.joaomgcd.autotools.intent.IntentMuzei</plugintypeid>
-					<plugintypeid-type>java.lang.String</plugintypeid-type>
-				</Vals>
-			</Bundle>
-			<Str sr="arg1" ve="3">com.joaomgcd.autotools</Str>
-			<Str sr="arg2" ve="3">com.joaomgcd.autotools.activity.ActivityConfigMuzei</Str>
-			<Int sr="arg3" val="60"/>
-			<Int sr="arg4" val="1"/>
-		</Action>
-		<Action sr="act10" ve="7">
-			<code>547</code>
-			<Str sr="arg0" ve="3">%LIGHT_PRESENT</Str>
-			<Str sr="arg1" ve="3">no</Str>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-			<Int sr="arg4" val="0"/>
-			<Int sr="arg5" val="3"/>
-			<Int sr="arg6" val="1"/>
-		</Action>
-		<Action sr="act11" ve="7">
-			<code>559</code>
-			<on>false</on>
-			<Str sr="arg0" ve="3">No light</Str>
-			<Str sr="arg1" ve="3">default:default</Str>
-			<Int sr="arg2" val="3"/>
-			<Int sr="arg3" val="5"/>
-			<Int sr="arg4" val="5"/>
-			<Int sr="arg5" val="1"/>
-			<Int sr="arg6" val="0"/>
-			<Int sr="arg7" val="0"/>
-		</Action>
-		<Action sr="act12" ve="7">
-			<code>43</code>
-		</Action>
-		<Action sr="act13" ve="7">
-			<code>547</code>
-			<Str sr="arg0" ve="3">%LIGHT_PRESENT</Str>
-			<Str sr="arg1" ve="3">yes</Str>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-			<Int sr="arg4" val="0"/>
-			<Int sr="arg5" val="3"/>
-			<Int sr="arg6" val="1"/>
-		</Action>
-		<Action sr="act14" ve="7">
-			<code>559</code>
-			<on>false</on>
-			<Str sr="arg0" ve="3">Good light</Str>
-			<Str sr="arg1" ve="3">default:default</Str>
-			<Int sr="arg2" val="3"/>
-			<Int sr="arg3" val="5"/>
-			<Int sr="arg4" val="5"/>
-			<Int sr="arg5" val="1"/>
-			<Int sr="arg6" val="0"/>
-			<Int sr="arg7" val="0"/>
-		</Action>
-		<Action sr="act15" ve="7">
-			<code>38</code>
-		</Action>
-		<Action sr="act2" ve="7">
-			<code>1906260443</code>
-			<label>#020200 #000200 #030200</label>
-			<on>false</on>
-			<Bundle sr="arg0">
-				<Vals sr="val">
-					<com.twofortyfouram.locale.intent.extra.BLURB>Image: /storage/emulated/0/Tasker/projects/Pics/pic.jpg
-Colors: true</com.twofortyfouram.locale.intent.extra.BLURB>
-					<com.twofortyfouram.locale.intent.extra.BLURB-type>java.lang.String</com.twofortyfouram.locale.intent.extra.BLURB-type>
-					<net.dinglisch.android.tasker.JSON_ENCODED_KEYS>parameters</net.dinglisch.android.tasker.JSON_ENCODED_KEYS>
-					<net.dinglisch.android.tasker.JSON_ENCODED_KEYS-type>java.lang.String</net.dinglisch.android.tasker.JSON_ENCODED_KEYS-type>
-					<net.dinglisch.android.tasker.RELEVANT_VARIABLES>&lt;StringArray sr=""&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;%atcolorprimary
-Primary Color
-The most visually representative color of the image&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES1&gt;%atcolorsecondary
-Secondary Color
-The second most preeminent color of the image&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES1&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES2&gt;%atcolortertiary
-Tertiary Color
-The third preeminent color of the image&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES2&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES3&gt;%err
-Error Code
-Only available if you select &amp;lt;b&amp;gt;Continue Task After Error&amp;lt;/b&amp;gt; and the action ends in error&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES3&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES4&gt;%errmsg
-Error Message
-Only available if you select &amp;lt;b&amp;gt;Continue Task After Error&amp;lt;/b&amp;gt; and the action ends in error&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES4&gt;&lt;/StringArray&gt;</net.dinglisch.android.tasker.RELEVANT_VARIABLES>
-					<net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>[Ljava.lang.String;</net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>
-					<net.dinglisch.android.tasker.extras.VARIABLE_REPLACE_KEYS>parameters plugininstanceid plugintypeid </net.dinglisch.android.tasker.extras.VARIABLE_REPLACE_KEYS>
-					<net.dinglisch.android.tasker.extras.VARIABLE_REPLACE_KEYS-type>java.lang.String</net.dinglisch.android.tasker.extras.VARIABLE_REPLACE_KEYS-type>
-					<net.dinglisch.android.tasker.subbundled>true</net.dinglisch.android.tasker.subbundled>
-					<net.dinglisch.android.tasker.subbundled-type>java.lang.Boolean</net.dinglisch.android.tasker.subbundled-type>
-					<parameters>{"inputImageColors":{"imageColorsFile":"/storage/emulated/0/Tasker/projects/Pics/pic.jpg","shouldGetImageColors":true,"shouldGetImageDimensions":false},"inputMuzei":{},"inputWallpapersDirect":{},"generatedValues":{}}</parameters>
-					<parameters-type>java.lang.String</parameters-type>
-					<plugininstanceid>af7b2941-9c37-49dc-b53a-ef200b86fcf5</plugininstanceid>
-					<plugininstanceid-type>java.lang.String</plugininstanceid-type>
-					<plugintypeid>com.joaomgcd.autotools.intent.IntentMuzei</plugintypeid>
-					<plugintypeid-type>java.lang.String</plugintypeid-type>
-				</Vals>
-			</Bundle>
-			<Str sr="arg1" ve="3">com.joaomgcd.autotools</Str>
-			<Str sr="arg2" ve="3">com.joaomgcd.autotools.activity.ActivityConfigMuzei</Str>
-			<Int sr="arg3" val="60"/>
-			<Int sr="arg4" val="1"/>
-		</Action>
-		<Action sr="act3" ve="7">
-			<code>377</code>
-			<on>false</on>
-			<Bundle sr="arg0">
-				<Vals sr="val">
-					<net.dinglisch.android.tasker.RELEVANT_VARIABLES>&lt;StringArray sr=""&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;%td_button
-Button
-The label of the button that was clicked&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;&lt;/StringArray&gt;</net.dinglisch.android.tasker.RELEVANT_VARIABLES>
-					<net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>[Ljava.lang.String;</net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>
-				</Vals>
-			</Bundle>
-			<Str sr="arg1" ve="3"/>
-			<Str sr="arg2" ve="3">%atcolorprimary %atcolorsecondary %atcolortertiary</Str>
-			<Str sr="arg3" ve="3"/>
-			<Str sr="arg4" ve="3"/>
-			<Str sr="arg5" ve="3"/>
-			<Int sr="arg6" val="30"/>
-			<Int sr="arg7" val="0"/>
-			<Str sr="arg8" ve="3"/>
-			<Str sr="arg9" ve="3"/>
-		</Action>
-		<Action sr="act4" ve="7">
-			<code>129</code>
-			<Str sr="arg0" ve="3">var keys = ["primary", "secondary", "tertiary"];
-
-for (var i = 0; i &lt; keys.length; i++) {
-    var name = keys[i];
-    var hex  = local("atcolor" + name).replace("#", "");
-    var r = parseInt(hex.substring(0, 2), 16);
-    var g = parseInt(hex.substring(2, 4), 16);
-    var b = parseInt(hex.substring(4, 6), 16);
-    setLocal("atcolor" + name + "_d1", r);
-    setLocal("atcolor" + name + "_d2", g);
-    setLocal("atcolor" + name + "_d3", b);
-}</Str>
-			<Str sr="arg1" ve="3"/>
-			<Int sr="arg2" val="1"/>
-			<Int sr="arg3" val="45"/>
-		</Action>
-		<Action sr="act5" ve="7">
-			<code>547</code>
-			<Str sr="arg0" ve="3">%primarycolor</Str>
-			<Str sr="arg1" ve="3">dark</Str>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-			<Int sr="arg4" val="0"/>
-			<Int sr="arg5" val="3"/>
-			<Int sr="arg6" val="1"/>
-			<ConditionList sr="if">
-				<bool0>And</bool0>
-				<bool1>And</bool1>
-				<Condition sr="c0" ve="3">
-					<lhs>%atcolorprimary_d1</lhs>
-					<op>6</op>
-					<rhs>17</rhs>
-				</Condition>
-				<Condition sr="c1" ve="3">
-					<lhs>%atcolorprimary_d2</lhs>
-					<op>6</op>
-					<rhs>17</rhs>
-				</Condition>
-				<Condition sr="c2" ve="3">
-					<lhs>%atcolorprimary_d3</lhs>
-					<op>6</op>
-					<rhs>17</rhs>
-				</Condition>
-			</ConditionList>
-		</Action>
-		<Action sr="act6" ve="7">
-			<code>547</code>
-			<Str sr="arg0" ve="3">%secondarycolor</Str>
-			<Str sr="arg1" ve="3">dark</Str>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-			<Int sr="arg4" val="0"/>
-			<Int sr="arg5" val="3"/>
-			<Int sr="arg6" val="1"/>
-			<ConditionList sr="if">
-				<bool0>And</bool0>
-				<bool1>And</bool1>
-				<Condition sr="c0" ve="3">
-					<lhs>%atcolorsecondary_d1</lhs>
-					<op>6</op>
-					<rhs>17</rhs>
-				</Condition>
-				<Condition sr="c1" ve="3">
-					<lhs>%atcolorsecondary_d2</lhs>
-					<op>6</op>
-					<rhs>17</rhs>
-				</Condition>
-				<Condition sr="c2" ve="3">
-					<lhs>%atcolorsecondary_d3</lhs>
-					<op>6</op>
-					<rhs>17</rhs>
-				</Condition>
-			</ConditionList>
-		</Action>
-		<Action sr="act7" ve="7">
-			<code>547</code>
-			<Str sr="arg0" ve="3">%tertiarycolor</Str>
-			<Str sr="arg1" ve="3">dark</Str>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-			<Int sr="arg4" val="0"/>
-			<Int sr="arg5" val="3"/>
-			<Int sr="arg6" val="1"/>
-			<ConditionList sr="if">
-				<bool0>And</bool0>
-				<bool1>And</bool1>
-				<Condition sr="c0" ve="3">
-					<lhs>%atcolortertiary_d1</lhs>
-					<op>6</op>
-					<rhs>17</rhs>
-				</Condition>
-				<Condition sr="c1" ve="3">
-					<lhs>%atcolortertiary_d2</lhs>
-					<op>6</op>
-					<rhs>17</rhs>
-				</Condition>
-				<Condition sr="c2" ve="3">
-					<lhs>%atcolortertiary_d3</lhs>
-					<op>6</op>
-					<rhs>17</rhs>
-				</Condition>
-			</ConditionList>
-		</Action>
-		<Action sr="act8" ve="7">
-			<code>377</code>
-			<se>false</se>
-			<Bundle sr="arg0">
-				<Vals sr="val">
-					<net.dinglisch.android.tasker.RELEVANT_VARIABLES>&lt;StringArray sr=""&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;%td_button
-Button
-The label of the button that was clicked&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;&lt;/StringArray&gt;</net.dinglisch.android.tasker.RELEVANT_VARIABLES>
-					<net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>[Ljava.lang.String;</net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>
-				</Vals>
-			</Bundle>
-			<Str sr="arg1" ve="3"/>
-			<Str sr="arg2" ve="3">hex - %atcolorprimary %atcolorsecondary %atcolortertiary
-
-_d - 
-%atcolorprimary_d()
-%atcolorsecondary_d()
-%atcolortertiary_d()
-
-dark - %primarycolor , %secondarycolor , %tertiarycolor</Str>
-			<Str sr="arg3" ve="3"/>
-			<Str sr="arg4" ve="3"/>
-			<Str sr="arg5" ve="3"/>
-			<Int sr="arg6" val="30"/>
-			<Int sr="arg7" val="0"/>
-			<Str sr="arg8" ve="3"/>
-			<Str sr="arg9" ve="3"/>
-		</Action>
-		<Action sr="act9" ve="7">
-			<code>37</code>
-			<coll>false</coll>
 			<ConditionList sr="if">
 				<bool0>Or</bool0>
 				<bool1>Or</bool1>
 				<Condition sr="c0" ve="3">
-					<lhs>%primarycolor</lhs>
-					<op>2</op>
-					<rhs>dark</rhs>
+					<lhs>%qtime</lhs>
+					<op>7</op>
+					<rhs>5</rhs>
 				</Condition>
 				<Condition sr="c1" ve="3">
-					<lhs>%secondarycolor</lhs>
+					<lhs>%SCREEN</lhs>
 					<op>2</op>
-					<rhs>dark</rhs>
+					<rhs>off</rhs>
 				</Condition>
 				<Condition sr="c2" ve="3">
-					<lhs>%tertiarycolor</lhs>
-					<op>2</op>
-					<rhs>dark</rhs>
+					<lhs>%PACTIVE</lhs>
+					<op>4</op>
+					<rhs>.*(Torch Toggle|Autobrightness - Light Lvl).*</rhs>
 				</Condition>
 			</ConditionList>
+		</Action>
+		<Action sr="act1" ve="7">
+			<code>137</code>
+			<Int sr="arg0" val="0"/>
+			<Str sr="arg1" ve="3"/>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%PACTIVE</lhs>
+					<op>4</op>
+					<rhs>.*(Torch Toggle|Autobrightness - Light Lvl).*</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act2" ve="7">
+			<code>808</code>
+			<Int sr="arg0" val="0"/>
 		</Action>
 	</Task>
 	<Task sr="task31">
@@ -11127,7 +10976,7 @@ setGlobal('sensorprivacy_id',sensorprivacy_id);</Str>
 	</Task>
 	<Task sr="task4">
 		<cdate>1759618008133</cdate>
-		<edate>1794632401580</edate>
+		<edate>1795196045886</edate>
 		<id>4</id>
 		<Action sr="act0" ve="7">
 			<code>905</code>
@@ -11350,7 +11199,7 @@ setGlobal('sensorprivacy_id',sensorprivacy_id);</Str>
 	</Task>
 	<Task sr="task46">
 		<cdate>1759650620765</cdate>
-		<edate>1794974989218</edate>
+		<edate>1795380050206</edate>
 		<id>46</id>
 		<nme>Wan Check Switch</nme>
 		<pri>100</pri>
@@ -12367,7 +12216,7 @@ A JSON structure with every available info about the networks that are not activ
 	</Task>
 	<Task sr="task5">
 		<cdate>1759623613029</cdate>
-		<edate>1793978018946</edate>
+		<edate>1795196090944</edate>
 		<id>5</id>
 		<pri>100</pri>
 		<Action sr="act0" ve="7">
@@ -12379,47 +12228,6 @@ A JSON structure with every available info about the networks that are not activ
 			<Int sr="arg0" val="0"/>
 		</Action>
 		<Action sr="act2" ve="7">
-			<code>549</code>
-			<Str sr="arg0" ve="3">%NAV_ROUTING</Str>
-			<Int sr="arg1" val="0"/>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-		</Action>
-		<Action sr="act3" ve="7">
-			<code>130</code>
-			<on>false</on>
-			<Str sr="arg0" ve="3">Toggle Profiles</Str>
-			<Int sr="arg1">
-				<var>%priority</var>
-			</Int>
-			<Int sr="arg10" val="1"/>
-			<Str sr="arg2" ve="3">Fg Net Flags Set,Bg Net (Un)Set</Str>
-			<Str sr="arg3" ve="3">off</Str>
-			<Str sr="arg4" ve="3"/>
-			<Int sr="arg5" val="0"/>
-			<Int sr="arg6" val="0"/>
-			<Str sr="arg7" ve="3"/>
-			<Int sr="arg8" val="0"/>
-			<Int sr="arg9" val="0"/>
-		</Action>
-		<Action sr="act4" ve="7">
-			<code>130</code>
-			<on>false</on>
-			<Str sr="arg0" ve="3">Toggle Profiles</Str>
-			<Int sr="arg1">
-				<var>%priority</var>
-			</Int>
-			<Int sr="arg10" val="1"/>
-			<Str sr="arg2" ve="3">Fg Net Flags Set,Bg Net (Un)Set</Str>
-			<Str sr="arg3" ve="3">on</Str>
-			<Str sr="arg4" ve="3"/>
-			<Int sr="arg5" val="0"/>
-			<Int sr="arg6" val="0"/>
-			<Str sr="arg7" ve="3"/>
-			<Int sr="arg8" val="0"/>
-			<Int sr="arg9" val="0"/>
-		</Action>
-		<Action sr="act5" ve="7">
 			<code>130</code>
 			<Str sr="arg0" ve="3">Profile Enablement Bounce</Str>
 			<Int sr="arg1">
@@ -12611,7 +12419,7 @@ A JSON structure with every available info about the networks that are not activ
 	</Task>
 	<Task sr="task53">
 		<cdate>1759093117144</cdate>
-		<edate>1794975861647</edate>
+		<edate>1795194701205</edate>
 		<id>53</id>
 		<nme>Redundant Net Src Switch</nme>
 		<pri>100</pri>
@@ -17199,13 +17007,13 @@ Only available if you select &amp;lt;b&amp;gt;Continue Task After Error&amp;lt;/
 	</Task>
 	<Task sr="task88">
 		<cdate>1762037634313</cdate>
-		<edate>1793550597893</edate>
+		<edate>1795237542601</edate>
 		<id>88</id>
 		<nme>All Vol Set</nme>
-		<pri>100</pri>
+		<pri>7</pri>
 		<Action sr="act0" ve="7">
 			<code>37</code>
-			<coll>true</coll>
+			<coll>false</coll>
 			<ConditionList sr="if">
 				<Condition sr="c0" ve="3">
 					<lhs>%par1</lhs>
@@ -17236,7 +17044,7 @@ Selected Index
 			<Int sr="arg12" val="0"/>
 			<Str sr="arg13" ve="3"/>
 			<Str sr="arg2" ve="3">select volume lvl (15 is the highest lvl)</Str>
-			<Str sr="arg3" ve="3">0,3,7,11,15</Str>
+			<Str sr="arg3" ve="3">0,3,7,11,15,16</Str>
 			<Str sr="arg4" ve="3"/>
 			<Str sr="arg5" ve="3"/>
 			<Str sr="arg6" ve="3"/>
@@ -17329,6 +17137,9 @@ Selected Index
 			<Int sr="arg1" val="1"/>
 			<Int sr="arg2" val="0"/>
 		</Action>
+		<Img sr="icn" ve="2">
+			<nme>mw_av_volume_up</nme>
+		</Img>
 	</Task>
 	<Task sr="task89">
 		<cdate>1775404626097</cdate>
@@ -18099,28 +17910,59 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 	</Task>
 	<Task sr="task99">
 		<cdate>1774794130821</cdate>
-		<edate>1795017567986</edate>
+		<edate>1795377645804</edate>
 		<id>99</id>
 		<nme>Lazy Workflow Initializer</nme>
 		<pri>100</pri>
 		<Action sr="act0" ve="7">
+			<code>130</code>
+			<Str sr="arg0" ve="3">Toggle Profiles</Str>
+			<Int sr="arg1">
+				<var>%priority</var>
+			</Int>
+			<Int sr="arg10" val="1"/>
+			<Str sr="arg2" ve="3">Torch Toggle,Torch Flag - Face Down,Torch Flag - Light,Torch Toggle Var</Str>
+			<Str sr="arg3" ve="3">off</Str>
+			<Str sr="arg4" ve="3"/>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Str sr="arg7" ve="3"/>
+			<Int sr="arg8" val="0"/>
+			<Int sr="arg9" val="0"/>
+		</Action>
+		<Action sr="act1" ve="7">
 			<code>159</code>
 			<Str sr="arg0" ve="3">Battery Audio Toggle</Str>
 			<Int sr="arg1" val="2"/>
 		</Action>
-		<Action sr="act1" ve="7">
-			<code>159</code>
-			<Str sr="arg0" ve="3">Profile Toggle Mgr</Str>
-			<Int sr="arg1" val="0"/>
-		</Action>
 		<Action sr="act10" ve="7">
-			<code>549</code>
+			<code>547</code>
 			<Str sr="arg0" ve="3">%device_booted</Str>
+			<Str sr="arg1" ve="3">%par1</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%par1</lhs>
+					<op>12</op>
+					<rhs></rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act100" ve="7">
+			<code>549</code>
+			<Str sr="arg0" ve="3">%err</Str>
 			<Int sr="arg1" val="0"/>
 			<Int sr="arg2" val="0"/>
 			<Int sr="arg3" val="0"/>
 		</Action>
-		<Action sr="act100" ve="7">
+		<Action sr="act101" ve="7">
+			<code>43</code>
+		</Action>
+		<Action sr="act102" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%TASKER_HELPER_FOR_DATA_TOGGLE</Str>
 			<Str sr="arg1" ve="3">ui_only</Str>
@@ -18155,7 +17997,7 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act101" ve="7">
+		<Action sr="act103" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%TASKER_HELPER_FOR_DATA_TOGGLE</Str>
 			<Str sr="arg1" ve="3">works</Str>
@@ -18190,7 +18032,7 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act102" ve="7">
+		<Action sr="act104" ve="7">
 			<code>433</code>
 			<Int sr="arg0" val="2"/>
 			<Bundle sr="arg1">
@@ -18202,16 +18044,16 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Vals>
 			</Bundle>
 		</Action>
-		<Action sr="act103" ve="7">
-			<code>38</code>
-		</Action>
-		<Action sr="act104" ve="7">
-			<code>38</code>
-		</Action>
 		<Action sr="act105" ve="7">
 			<code>38</code>
 		</Action>
 		<Action sr="act106" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act107" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act108" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<label>same as actions 87-100 but for bluetooth</label>
@@ -18223,7 +18065,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act107" ve="7">
+		<Action sr="act109" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<ConditionList sr="if">
@@ -18234,7 +18076,19 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act108" ve="7">
+		<Action sr="act11" ve="7">
+			<code>37</code>
+			<coll>false</coll>
+			<label>flag values set at boot or at import</label>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%device_booted</lhs>
+					<op>2</op>
+					<rhs>true</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act110" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%tmp_bt_stat</Str>
 			<Str sr="arg1" ve="3">%BLUE</Str>
@@ -18244,7 +18098,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act109" ve="7">
+		<Action sr="act111" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<label>bluetooth toggle test via easer</label>
@@ -18256,17 +18110,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act11" ve="7">
-			<code>547</code>
-			<Str sr="arg0" ve="3">%APP_NET</Str>
-			<Str sr="arg1" ve="3">no</Str>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-			<Int sr="arg4" val="0"/>
-			<Int sr="arg5" val="3"/>
-			<Int sr="arg6" val="1"/>
-		</Action>
-		<Action sr="act110" ve="7">
+		<Action sr="act112" ve="7">
 			<code>877</code>
 			<Str sr="arg0" ve="3">BT_DISABLE</Str>
 			<Int sr="arg1" val="0"/>
@@ -18286,7 +18130,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act111" ve="7">
+		<Action sr="act113" ve="7">
 			<code>877</code>
 			<Str sr="arg0" ve="3">BT_ENABLE</Str>
 			<Int sr="arg1" val="0"/>
@@ -18306,7 +18150,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act112" ve="7">
+		<Action sr="act114" ve="7">
 			<code>30</code>
 			<Int sr="arg0" val="0"/>
 			<Int sr="arg1" val="5"/>
@@ -18314,7 +18158,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg3" val="0"/>
 			<Int sr="arg4" val="0"/>
 		</Action>
-		<Action sr="act113" ve="7">
+		<Action sr="act115" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%EASER_FOR_BT</Str>
 			<Str sr="arg1" ve="3">working</Str>
@@ -18331,7 +18175,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act114" ve="7">
+		<Action sr="act116" ve="7">
 			<code>549</code>
 			<Str sr="arg0" ve="3">%EASER_FOR_BT</Str>
 			<Int sr="arg1" val="0"/>
@@ -18345,7 +18189,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act115" ve="7">
+		<Action sr="act117" ve="7">
 			<code>877</code>
 			<Str sr="arg0" ve="3">BT_DISABLE</Str>
 			<Int sr="arg1" val="0"/>
@@ -18365,11 +18209,11 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act116" ve="7">
+		<Action sr="act118" ve="7">
 			<code>38</code>
 			<label>end of bluetooth toggle test via easer</label>
 		</Action>
-		<Action sr="act117" ve="7">
+		<Action sr="act119" ve="7">
 			<code>294</code>
 			<label>tasker settings bluetooth toggle test</label>
 			<se>false</se>
@@ -18382,7 +18226,14 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act118" ve="7">
+		<Action sr="act12" ve="7">
+			<code>549</code>
+			<Str sr="arg0" ve="3">%device_booted</Str>
+			<Int sr="arg1" val="0"/>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+		</Action>
+		<Action sr="act120" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<ConditionList sr="if">
@@ -18393,7 +18244,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act119" ve="7">
+		<Action sr="act121" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%TASKER_HELPER_FOR_BT_TOGGLE</Str>
 			<Str sr="arg1" ve="3">err</Str>
@@ -18403,20 +18254,10 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act12" ve="7">
-			<code>547</code>
-			<Str sr="arg0" ve="3">%BG_NET</Str>
-			<Str sr="arg1" ve="3">no</Str>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-			<Int sr="arg4" val="0"/>
-			<Int sr="arg5" val="3"/>
-			<Int sr="arg6" val="1"/>
-		</Action>
-		<Action sr="act120" ve="7">
+		<Action sr="act122" ve="7">
 			<code>43</code>
 		</Action>
-		<Action sr="act121" ve="7">
+		<Action sr="act123" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%TASKER_HELPER_FOR_BT_TOGGLE</Str>
 			<Str sr="arg1" ve="3">ui_only</Str>
@@ -18433,7 +18274,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act122" ve="7">
+		<Action sr="act124" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%TASKER_HELPER_FOR_BT_TOGGLE</Str>
 			<Str sr="arg1" ve="3">works</Str>
@@ -18450,22 +18291,22 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act123" ve="7">
+		<Action sr="act125" ve="7">
 			<code>294</code>
 			<se>false</se>
 			<Int sr="arg0" val="2"/>
 		</Action>
-		<Action sr="act124" ve="7">
+		<Action sr="act126" ve="7">
 			<code>38</code>
 			<label>end of tasker settings bluetooth toggle test</label>
 		</Action>
-		<Action sr="act125" ve="7">
-			<code>38</code>
-		</Action>
-		<Action sr="act126" ve="7">
-			<code>38</code>
-		</Action>
 		<Action sr="act127" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act128" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act129" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%DEV_MODE_TOGGLE_FLOW</Str>
 			<Str sr="arg1" ve="3">inactive</Str>
@@ -18475,34 +18316,9 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act128" ve="7">
-			<code>130</code>
-			<se>false</se>
-			<Str sr="arg0" ve="3">Toggle Profiles</Str>
-			<Int sr="arg1">
-				<var>%priority</var>
-			</Int>
-			<Int sr="arg10" val="1"/>
-			<Str sr="arg2" ve="3">Dev Mode State,App Based Disable Dev Mode Flag,App Based Enable Dev Mode Flag</Str>
-			<Str sr="arg3" ve="3">off</Str>
-			<Str sr="arg4" ve="3"/>
-			<Int sr="arg5" val="0"/>
-			<Int sr="arg6" val="0"/>
-			<Str sr="arg7" ve="3"/>
-			<Int sr="arg8" val="0"/>
-			<Int sr="arg9" val="0"/>
-		</Action>
-		<Action sr="act129" ve="7">
-			<code>30</code>
-			<Int sr="arg0" val="0"/>
-			<Int sr="arg1" val="1"/>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-			<Int sr="arg4" val="0"/>
-		</Action>
 		<Action sr="act13" ve="7">
 			<code>547</code>
-			<Str sr="arg0" ve="3">%FG_MAP</Str>
+			<Str sr="arg0" ve="3">%APP_NET</Str>
 			<Str sr="arg1" ve="3">no</Str>
 			<Int sr="arg2" val="0"/>
 			<Int sr="arg3" val="0"/>
@@ -18519,7 +18335,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			</Int>
 			<Int sr="arg10" val="1"/>
 			<Str sr="arg2" ve="3">Dev Mode State,App Based Disable Dev Mode Flag,App Based Enable Dev Mode Flag</Str>
-			<Str sr="arg3" ve="3">on</Str>
+			<Str sr="arg3" ve="3">off</Str>
 			<Str sr="arg4" ve="3"/>
 			<Int sr="arg5" val="0"/>
 			<Int sr="arg6" val="0"/>
@@ -18528,16 +18344,41 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg9" val="0"/>
 		</Action>
 		<Action sr="act131" ve="7">
+			<code>30</code>
+			<Int sr="arg0" val="0"/>
+			<Int sr="arg1" val="1"/>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+		</Action>
+		<Action sr="act132" ve="7">
+			<code>130</code>
+			<se>false</se>
+			<Str sr="arg0" ve="3">Toggle Profiles</Str>
+			<Int sr="arg1">
+				<var>%priority</var>
+			</Int>
+			<Int sr="arg10" val="1"/>
+			<Str sr="arg2" ve="3">Dev Mode State,App Based Disable Dev Mode Flag,App Based Enable Dev Mode Flag</Str>
+			<Str sr="arg3" ve="3">on</Str>
+			<Str sr="arg4" ve="3"/>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Str sr="arg7" ve="3"/>
+			<Int sr="arg8" val="0"/>
+			<Int sr="arg9" val="0"/>
+		</Action>
+		<Action sr="act133" ve="7">
 			<code>159</code>
 			<Str sr="arg0" ve="3">Battery Audio Toggle</Str>
 			<Int sr="arg1" val="2"/>
 		</Action>
-		<Action sr="act132" ve="7">
+		<Action sr="act134" ve="7">
 			<code>159</code>
 			<Str sr="arg0" ve="3">Profile Toggle Mgr</Str>
 			<Int sr="arg1" val="1"/>
 		</Action>
-		<Action sr="act133" ve="7">
+		<Action sr="act135" ve="7">
 			<code>175</code>
 			<Int sr="arg0" val="0"/>
 			<ConditionList sr="if">
@@ -18554,7 +18395,93 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act134" ve="7">
+		<Action sr="act136" ve="7">
+			<code>408</code>
+			<Str sr="arg0" ve="3">/sdcard/Tasker/projects/Pics</Str>
+			<Int sr="arg1" val="1"/>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="1"/>
+		</Action>
+		<Action sr="act137" ve="7">
+			<code>409</code>
+			<Str sr="arg0" ve="3">/sdcard/Tasker/projects/Pics</Str>
+			<Int sr="arg1" val="1"/>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="1"/>
+		</Action>
+		<Action sr="act138" ve="7">
+			<code>410</code>
+			<Str sr="arg0" ve="3">/sdcard/Tasker/projects/Pics/light_pic.jpg</Str>
+			<Str sr="arg1" ve="3">%null()</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+		</Action>
+		<Action sr="act139" ve="7">
+			<code>1906260443</code>
+			<se>false</se>
+			<Bundle sr="arg0">
+				<Vals sr="val">
+					<com.twofortyfouram.locale.intent.extra.BLURB>Image: /sdcard/Tasker/projects/Pics/light_pic.jpg
+Colors: true</com.twofortyfouram.locale.intent.extra.BLURB>
+					<com.twofortyfouram.locale.intent.extra.BLURB-type>java.lang.String</com.twofortyfouram.locale.intent.extra.BLURB-type>
+					<net.dinglisch.android.tasker.JSON_ENCODED_KEYS>parameters</net.dinglisch.android.tasker.JSON_ENCODED_KEYS>
+					<net.dinglisch.android.tasker.JSON_ENCODED_KEYS-type>java.lang.String</net.dinglisch.android.tasker.JSON_ENCODED_KEYS-type>
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES>&lt;StringArray sr=""&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;%atcolorprimary
+Primary Color
+The most visually representative color of the image&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES1&gt;%atcolorsecondary
+Secondary Color
+The second most preeminent color of the image&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES1&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES2&gt;%atcolortertiary
+Tertiary Color
+The third preeminent color of the image&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES2&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES3&gt;%err
+Error Code
+Only available if you select &amp;lt;b&amp;gt;Continue Task After Error&amp;lt;/b&amp;gt; and the action ends in error&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES3&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES4&gt;%errmsg
+Error Message
+Only available if you select &amp;lt;b&amp;gt;Continue Task After Error&amp;lt;/b&amp;gt; and the action ends in error&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES4&gt;&lt;/StringArray&gt;</net.dinglisch.android.tasker.RELEVANT_VARIABLES>
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>[Ljava.lang.String;</net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>
+					<net.dinglisch.android.tasker.extras.VARIABLE_REPLACE_KEYS>parameters plugininstanceid plugintypeid </net.dinglisch.android.tasker.extras.VARIABLE_REPLACE_KEYS>
+					<net.dinglisch.android.tasker.extras.VARIABLE_REPLACE_KEYS-type>java.lang.String</net.dinglisch.android.tasker.extras.VARIABLE_REPLACE_KEYS-type>
+					<net.dinglisch.android.tasker.subbundled>true</net.dinglisch.android.tasker.subbundled>
+					<net.dinglisch.android.tasker.subbundled-type>java.lang.Boolean</net.dinglisch.android.tasker.subbundled-type>
+					<parameters>{"inputImageColors":{"imageColorsFile":"/sdcard/Tasker/projects/Pics/light_pic.jpg","shouldGetImageColors":true,"shouldGetImageDimensions":false},"inputMuzei":{},"inputWallpapersDirect":{},"generatedValues":{}}</parameters>
+					<parameters-type>java.lang.String</parameters-type>
+					<plugininstanceid>af7b2941-9c37-49dc-b53a-ef200b86fcf5</plugininstanceid>
+					<plugininstanceid-type>java.lang.String</plugininstanceid-type>
+					<plugintypeid>com.joaomgcd.autotools.intent.IntentMuzei</plugintypeid>
+					<plugintypeid-type>java.lang.String</plugintypeid-type>
+				</Vals>
+			</Bundle>
+			<Str sr="arg1" ve="3">com.joaomgcd.autotools</Str>
+			<Str sr="arg2" ve="3">com.joaomgcd.autotools.activity.ActivityConfigMuzei</Str>
+			<Int sr="arg3" val="60"/>
+			<Int sr="arg4" val="1"/>
+		</Action>
+		<Action sr="act14" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%BG_NET</Str>
+			<Str sr="arg1" ve="3">no</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act140" ve="7">
+			<code>130</code>
+			<Str sr="arg0" ve="3">Toggle Profiles</Str>
+			<Int sr="arg1">
+				<var>%priority</var>
+			</Int>
+			<Int sr="arg10" val="1"/>
+			<Str sr="arg2" ve="3">Torch Toggle,Torch Flag - Face Down,Torch Flag - Light,Torch Toggle Var</Str>
+			<Str sr="arg3" ve="3">on</Str>
+			<Str sr="arg4" ve="3"/>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Str sr="arg7" ve="3"/>
+			<Int sr="arg8" val="0"/>
+			<Int sr="arg9" val="0"/>
+		</Action>
+		<Action sr="act141" ve="7">
 			<code>130</code>
 			<Str sr="arg0" ve="3">Screen State Based Msg</Str>
 			<Int sr="arg1">
@@ -18570,19 +18497,9 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg8" val="0"/>
 			<Int sr="arg9" val="0"/>
 		</Action>
-		<Action sr="act14" ve="7">
-			<code>547</code>
-			<Str sr="arg0" ve="3">%BG_MAP</Str>
-			<Str sr="arg1" ve="3">no</Str>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-			<Int sr="arg4" val="0"/>
-			<Int sr="arg5" val="3"/>
-			<Int sr="arg6" val="1"/>
-		</Action>
 		<Action sr="act15" ve="7">
 			<code>547</code>
-			<Str sr="arg0" ve="3">%FG_OBD</Str>
+			<Str sr="arg0" ve="3">%FG_MAP</Str>
 			<Str sr="arg1" ve="3">no</Str>
 			<Int sr="arg2" val="0"/>
 			<Int sr="arg3" val="0"/>
@@ -18592,7 +18509,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 		</Action>
 		<Action sr="act16" ve="7">
 			<code>547</code>
-			<Str sr="arg0" ve="3">%BG_OBD</Str>
+			<Str sr="arg0" ve="3">%BG_MAP</Str>
 			<Str sr="arg1" ve="3">no</Str>
 			<Int sr="arg2" val="0"/>
 			<Int sr="arg3" val="0"/>
@@ -18602,7 +18519,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 		</Action>
 		<Action sr="act17" ve="7">
 			<code>547</code>
-			<Str sr="arg0" ve="3">%RECENTS_SCREEN</Str>
+			<Str sr="arg0" ve="3">%FG_OBD</Str>
 			<Str sr="arg1" ve="3">no</Str>
 			<Int sr="arg2" val="0"/>
 			<Int sr="arg3" val="0"/>
@@ -18611,6 +18528,31 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg6" val="1"/>
 		</Action>
 		<Action sr="act18" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%BG_OBD</Str>
+			<Str sr="arg1" ve="3">no</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act19" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%RECENTS_SCREEN</Str>
+			<Str sr="arg1" ve="3">no</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act2" ve="7">
+			<code>159</code>
+			<Str sr="arg0" ve="3">Profile Toggle Mgr</Str>
+			<Int sr="arg1" val="0"/>
+		</Action>
+		<Action sr="act20" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%CAMERA_LOCK</Str>
 			<Str sr="arg1" ve="3">false</Str>
@@ -18627,7 +18569,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act19" ve="7">
+		<Action sr="act21" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%NET_SRC_TOGGLE_COUNT</Str>
 			<Str sr="arg1" ve="3">0</Str>
@@ -18637,21 +18579,14 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act2" ve="7">
-			<code>549</code>
-			<Str sr="arg0" ve="3">%AIRPLANE_BOARDED</Str>
-			<Int sr="arg1" val="0"/>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-		</Action>
-		<Action sr="act20" ve="7">
+		<Action sr="act22" ve="7">
 			<code>549</code>
 			<Str sr="arg0" ve="3">%FG_NET_APP_NAME</Str>
 			<Int sr="arg1" val="0"/>
 			<Int sr="arg2" val="0"/>
 			<Int sr="arg3" val="0"/>
 		</Action>
-		<Action sr="act21" ve="7">
+		<Action sr="act23" ve="7">
 			<code>549</code>
 			<Str sr="arg0" ve="3">%WAKE_UP_NUM</Str>
 			<Int sr="arg1" val="0"/>
@@ -18665,10 +18600,10 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act22" ve="7">
+		<Action sr="act24" ve="7">
 			<code>38</code>
 		</Action>
-		<Action sr="act23" ve="7">
+		<Action sr="act25" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<label>set wan flags to negative if no wifi connection</label>
@@ -18680,7 +18615,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act24" ve="7">
+		<Action sr="act26" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%WAN_ACCESSIBLE</Str>
 			<Str sr="arg1" ve="3">NULL</Str>
@@ -18690,7 +18625,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act25" ve="7">
+		<Action sr="act27" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%WIFI_CONNECTED</Str>
 			<Str sr="arg1" ve="3">no</Str>
@@ -18700,17 +18635,24 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act26" ve="7">
+		<Action sr="act28" ve="7">
 			<code>43</code>
 		</Action>
-		<Action sr="act27" ve="7">
+		<Action sr="act29" ve="7">
 			<code>432</code>
 			<Bundle sr="arg0">
 				<Vals sr="val"/>
 			</Bundle>
 			<Int sr="arg1" val="0"/>
 		</Action>
-		<Action sr="act28" ve="7">
+		<Action sr="act3" ve="7">
+			<code>549</code>
+			<Str sr="arg0" ve="3">%AIRPLANE_BOARDED</Str>
+			<Int sr="arg1" val="0"/>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+		</Action>
+		<Action sr="act30" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%WIFI_CONNECTED</Str>
 			<Str sr="arg1" ve="3">yes</Str>
@@ -18720,7 +18662,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act29" ve="7">
+		<Action sr="act31" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%WAN_ACCESSIBLE</Str>
 			<Str sr="arg1" ve="3">yes</Str>
@@ -18737,20 +18679,10 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act3" ve="7">
-			<code>547</code>
-			<Str sr="arg0" ve="3">%PROFILE_TOGGLE</Str>
-			<Str sr="arg1" ve="3">inactive</Str>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-			<Int sr="arg4" val="0"/>
-			<Int sr="arg5" val="3"/>
-			<Int sr="arg6" val="1"/>
-		</Action>
-		<Action sr="act30" ve="7">
+		<Action sr="act32" ve="7">
 			<code>38</code>
 		</Action>
-		<Action sr="act31" ve="7">
+		<Action sr="act33" ve="7">
 			<code>547</code>
 			<label>globals for automate flow id's</label>
 			<Str sr="arg0" ve="3">%AUTOMATE_CONTENT_BASE_URI</Str>
@@ -18761,7 +18693,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act32" ve="7">
+		<Action sr="act34" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%AUTOMATE_SETTINGS_CHECK_FLOW</Str>
 			<Str sr="arg1" ve="3">%AUTOMATE_CONTENT_BASE_URI/58</Str>
@@ -18771,7 +18703,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act33" ve="7">
+		<Action sr="act35" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%AUTOMATE_CELLULAR_DATA_CHECK</Str>
 			<Str sr="arg1" ve="3">%AUTOMATE_SETTINGS_CHECK_FLOW/statements/1</Str>
@@ -18781,7 +18713,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act34" ve="7">
+		<Action sr="act36" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%AUTOMATE_SIM_CHECK</Str>
 			<Str sr="arg1" ve="3">%AUTOMATE_SETTINGS_CHECK_FLOW/statements/10</Str>
@@ -18791,7 +18723,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act35" ve="7">
+		<Action sr="act37" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%AUTOMATE_WIFI_CHECK</Str>
 			<Str sr="arg1" ve="3">%AUTOMATE_SETTINGS_CHECK_FLOW/statements/34</Str>
@@ -18801,7 +18733,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act36" ve="7">
+		<Action sr="act38" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%AUTOMATE_HOTSPOT_CHECK</Str>
 			<Str sr="arg1" ve="3">%AUTOMATE_SETTINGS_CHECK_FLOW/statements/25</Str>
@@ -18811,7 +18743,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act37" ve="7">
+		<Action sr="act39" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%AUTOMATE_POWER_SRC_EVENT_CHECK</Str>
 			<Str sr="arg1" ve="3">%AUTOMATE_SETTINGS_CHECK_FLOW/statements/68</Str>
@@ -18821,7 +18753,17 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act38" ve="7">
+		<Action sr="act4" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%BATTERY_AUDIOS_RUNNING</Str>
+			<Str sr="arg1" ve="3">false</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act40" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%AUTOMATE_VARS_SET_AT_BOOT</Str>
 			<Str sr="arg1" ve="3">%AUTOMATE_CONTENT_BASE_URI/63/statements/1</Str>
@@ -18831,7 +18773,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act39" ve="7">
+		<Action sr="act41" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%AUTOMATE_ALARMY_CALL</Str>
 			<Str sr="arg1" ve="3">%AUTOMATE_CONTENT_BASE_URI/31/statements/1</Str>
@@ -18841,23 +18783,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act4" ve="7">
-			<code>130</code>
-			<Str sr="arg0" ve="3">Screen State Based Msg</Str>
-			<Int sr="arg1">
-				<var>%priority</var>
-			</Int>
-			<Int sr="arg10" val="1"/>
-			<Str sr="arg2" ve="3">Tasker initializing lazy workflow at boot</Str>
-			<Str sr="arg3" ve="3"/>
-			<Str sr="arg4" ve="3"/>
-			<Int sr="arg5" val="0"/>
-			<Int sr="arg6" val="0"/>
-			<Str sr="arg7" ve="3"/>
-			<Int sr="arg8" val="0"/>
-			<Int sr="arg9" val="0"/>
-		</Action>
-		<Action sr="act40" ve="7">
+		<Action sr="act42" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%AUTOMATE_CLICK_PIC</Str>
 			<Str sr="arg1" ve="3">%AUTOMATE_CONTENT_BASE_URI/92/statements/1</Str>
@@ -18867,7 +18793,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act41" ve="7">
+		<Action sr="act43" ve="7">
 			<code>547</code>
 			<label>end of globals for automate flow id's</label>
 			<Str sr="arg0" ve="3">%AUTOMATE_VARS_BATTERY_AUDIO</Str>
@@ -18878,7 +18804,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act42" ve="7">
+		<Action sr="act44" ve="7">
 			<code>123</code>
 			<label>check root</label>
 			<Str sr="arg0" ve="3">which su &amp;&gt;/dev/null &amp;&amp; echo "su" || echo "nosu"</Str>
@@ -18891,7 +18817,7 @@ true if it after the action the setting is enabled, false if not&lt;/_array_net.
 			<Int sr="arg7" val="0"/>
 			<Int sr="arg8" val="0"/>
 		</Action>
-		<Action sr="act43" ve="7">
+		<Action sr="act45" ve="7">
 			<code>474</code>
 			<label>check existence of work profile &amp; what it's state is</label>
 			<Str sr="arg0" ve="3">import android.os.UserManager;
@@ -18912,7 +18838,7 @@ return new String [] {"false", ""};</Str>
 			<Str sr="arg1" ve="3">%work_profile_stat</Str>
 			<Int sr="arg2" val="1"/>
 		</Action>
-		<Action sr="act44" ve="7">
+		<Action sr="act46" ve="7">
 			<code>37</code>
 			<coll>true</coll>
 			<label>check if work profile exists &amp; set it's state as flags</label>
@@ -18924,7 +18850,7 @@ return new String [] {"false", ""};</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act45" ve="7">
+		<Action sr="act47" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%WORK_PROFILE</Str>
 			<Str sr="arg1" ve="3">%work_profile_stat2</Str>
@@ -18934,7 +18860,7 @@ return new String [] {"false", ""};</Str>
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act46" ve="7">
+		<Action sr="act48" ve="7">
 			<code>159</code>
 			<Str sr="arg0" ve="3">Work Profile Set</Str>
 			<Int sr="arg1" val="1"/>
@@ -18946,7 +18872,7 @@ return new String [] {"false", ""};</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act47" ve="7">
+		<Action sr="act49" ve="7">
 			<code>43</code>
 			<ConditionList sr="if">
 				<Condition sr="c0" ve="3">
@@ -18956,7 +18882,17 @@ return new String [] {"false", ""};</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act48" ve="7">
+		<Action sr="act5" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%PROFILE_TOGGLE</Str>
+			<Str sr="arg1" ve="3">inactive</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act50" ve="7">
 			<code>159</code>
 			<Str sr="arg0" ve="3">Work Profile Set</Str>
 			<Int sr="arg1" val="0"/>
@@ -18968,26 +18904,10 @@ return new String [] {"false", ""};</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act49" ve="7">
+		<Action sr="act51" ve="7">
 			<code>38</code>
 		</Action>
-		<Action sr="act5" ve="7">
-			<code>130</code>
-			<Str sr="arg0" ve="3">TTS Test</Str>
-			<Int sr="arg1">
-				<var>%priority</var>
-			</Int>
-			<Int sr="arg10" val="1"/>
-			<Str sr="arg2" ve="3"/>
-			<Str sr="arg3" ve="3"/>
-			<Str sr="arg4" ve="3"/>
-			<Int sr="arg5" val="0"/>
-			<Int sr="arg6" val="0"/>
-			<Str sr="arg7" ve="3"/>
-			<Int sr="arg8" val="0"/>
-			<Int sr="arg9" val="0"/>
-		</Action>
-		<Action sr="act50" ve="7">
+		<Action sr="act52" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%NET_SRC_TOGGLE_COUNT</Str>
 			<Str sr="arg1" ve="3">0</Str>
@@ -18997,7 +18917,7 @@ return new String [] {"false", ""};</Str>
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act51" ve="7">
+		<Action sr="act53" ve="7">
 			<code>877</code>
 			<label>Tasker - Check Set boot stuff (Automate flo)</label>
 			<Str sr="arg0" ve="3">com.llamalab.automate.intent.action.START_FLOW</Str>
@@ -19011,7 +18931,7 @@ return new String [] {"false", ""};</Str>
 			<Str sr="arg8" ve="3"/>
 			<Int sr="arg9" val="1"/>
 		</Action>
-		<Action sr="act52" ve="7">
+		<Action sr="act54" ve="7">
 			<code>130</code>
 			<Str sr="arg0" ve="3">Default Xor Profiles</Str>
 			<Int sr="arg1">
@@ -19027,7 +18947,7 @@ return new String [] {"false", ""};</Str>
 			<Int sr="arg8" val="0"/>
 			<Int sr="arg9" val="0"/>
 		</Action>
-		<Action sr="act53" ve="7">
+		<Action sr="act55" ve="7">
 			<code>130</code>
 			<on>false</on>
 			<Str sr="arg0" ve="3">Profile to Flow Runner</Str>
@@ -19044,7 +18964,7 @@ return new String [] {"false", ""};</Str>
 			<Int sr="arg8" val="0"/>
 			<Int sr="arg9" val="0"/>
 		</Action>
-		<Action sr="act54" ve="7">
+		<Action sr="act56" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<label>disable gaming profile &amp; try the disable sensors toggle (if no root)</label>
@@ -19056,12 +18976,12 @@ return new String [] {"false", ""};</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act55" ve="7">
+		<Action sr="act57" ve="7">
 			<code>159</code>
 			<Str sr="arg0" ve="3">Gaming</Str>
 			<Int sr="arg1" val="0"/>
 		</Action>
-		<Action sr="act56" ve="7">
+		<Action sr="act58" ve="7">
 			<code>548</code>
 			<Str sr="arg0" ve="3">No root bin found. Disabled profiles needing root</Str>
 			<Int sr="arg1" val="0"/>
@@ -19080,7 +19000,7 @@ return new String [] {"false", ""};</Str>
 			<Str sr="arg8" ve="3"/>
 			<Int sr="arg9" val="1"/>
 		</Action>
-		<Action sr="act57" ve="7">
+		<Action sr="act59" ve="7">
 			<code>123</code>
 			<label>disable sensors (test)</label>
 			<Str sr="arg0" ve="3">service call sensor_privacy 9 i32 0 | wc -l</Str>
@@ -19100,7 +19020,23 @@ return new String [] {"false", ""};</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act58" ve="7">
+		<Action sr="act6" ve="7">
+			<code>130</code>
+			<Str sr="arg0" ve="3">Screen State Based Msg</Str>
+			<Int sr="arg1">
+				<var>%priority</var>
+			</Int>
+			<Int sr="arg10" val="1"/>
+			<Str sr="arg2" ve="3">Tasker initializing lazy workflow at boot</Str>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Str sr="arg7" ve="3"/>
+			<Int sr="arg8" val="0"/>
+			<Int sr="arg9" val="0"/>
+		</Action>
+		<Action sr="act60" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<label>disable gaming profile &amp; try the disable sensors toggle (if no root)</label>
@@ -19112,7 +19048,7 @@ return new String [] {"false", ""};</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act59" ve="7">
+		<Action sr="act61" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%TASKER_HELPER_FOR_SENSOR_TOGGLE</Str>
 			<Str sr="arg1" ve="3">privilege_only</Str>
@@ -19122,13 +19058,7 @@ return new String [] {"false", ""};</Str>
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act6" ve="7">
-			<code>348</code>
-			<Int sr="arg0" val="6"/>
-			<Str sr="arg1" ve="3"/>
-			<Str sr="arg2" ve="3">%PHONE_LOCK_SET</Str>
-		</Action>
-		<Action sr="act60" ve="7">
+		<Action sr="act62" ve="7">
 			<code>130</code>
 			<Str sr="arg0" ve="3">Screen State Based Msg</Str>
 			<Int sr="arg1">
@@ -19144,10 +19074,10 @@ return new String [] {"false", ""};</Str>
 			<Int sr="arg8" val="0"/>
 			<Int sr="arg9" val="0"/>
 		</Action>
-		<Action sr="act61" ve="7">
+		<Action sr="act63" ve="7">
 			<code>38</code>
 		</Action>
-		<Action sr="act62" ve="7">
+		<Action sr="act64" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%TASKER_HELPER_FOR_SENSOR_TOGGLE</Str>
 			<Str sr="arg1" ve="3">works</Str>
@@ -19164,10 +19094,10 @@ return new String [] {"false", ""};</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act63" ve="7">
+		<Action sr="act65" ve="7">
 			<code>38</code>
 		</Action>
-		<Action sr="act64" ve="7">
+		<Action sr="act66" ve="7">
 			<code>130</code>
 			<Str sr="arg0" ve="3">Enable Low Power Mode</Str>
 			<Int sr="arg1">
@@ -19190,7 +19120,7 @@ return new String [] {"false", ""};</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act65" ve="7">
+		<Action sr="act67" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<label>enable gaming profile if root</label>
@@ -19202,12 +19132,12 @@ return new String [] {"false", ""};</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act66" ve="7">
+		<Action sr="act68" ve="7">
 			<code>159</code>
 			<Str sr="arg0" ve="3">Gaming</Str>
 			<Int sr="arg1" val="1"/>
 		</Action>
-		<Action sr="act67" ve="7">
+		<Action sr="act69" ve="7">
 			<code>130</code>
 			<se>false</se>
 			<Str sr="arg0" ve="3">Regular Cpu Clock</Str>
@@ -19224,7 +19154,23 @@ return new String [] {"false", ""};</Str>
 			<Int sr="arg8" val="0"/>
 			<Int sr="arg9" val="0"/>
 		</Action>
-		<Action sr="act68" ve="7">
+		<Action sr="act7" ve="7">
+			<code>130</code>
+			<Str sr="arg0" ve="3">TTS Test</Str>
+			<Int sr="arg1">
+				<var>%priority</var>
+			</Int>
+			<Int sr="arg10" val="1"/>
+			<Str sr="arg2" ve="3"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Str sr="arg7" ve="3"/>
+			<Int sr="arg8" val="0"/>
+			<Int sr="arg9" val="0"/>
+		</Action>
+		<Action sr="act70" ve="7">
 			<code>130</code>
 			<Str sr="arg0" ve="3">Screen State Based Msg</Str>
 			<Int sr="arg1">
@@ -19240,39 +19186,33 @@ return new String [] {"false", ""};</Str>
 			<Int sr="arg8" val="0"/>
 			<Int sr="arg9" val="0"/>
 		</Action>
-		<Action sr="act69" ve="7">
+		<Action sr="act71" ve="7">
 			<code>159</code>
 			<Str sr="arg0" ve="3">Battery Audio Toggle</Str>
 			<Int sr="arg1" val="2"/>
 		</Action>
-		<Action sr="act7" ve="7">
-			<code>348</code>
-			<Int sr="arg0" val="5"/>
-			<Str sr="arg1" ve="3"/>
-			<Str sr="arg2" ve="3">%PHONE_LOCKED</Str>
-		</Action>
-		<Action sr="act70" ve="7">
+		<Action sr="act72" ve="7">
 			<code>159</code>
 			<Str sr="arg0" ve="3">Profile Toggle Mgr</Str>
 			<Int sr="arg1" val="1"/>
 		</Action>
-		<Action sr="act71" ve="7">
+		<Action sr="act73" ve="7">
 			<code>137</code>
 			<Int sr="arg0" val="0"/>
 			<Str sr="arg1" ve="3"/>
 		</Action>
-		<Action sr="act72" ve="7">
+		<Action sr="act74" ve="7">
 			<code>43</code>
 		</Action>
-		<Action sr="act73" ve="7">
+		<Action sr="act75" ve="7">
 			<code>159</code>
 			<Str sr="arg0" ve="3">Gaming</Str>
 			<Int sr="arg1" val="0"/>
 		</Action>
-		<Action sr="act74" ve="7">
+		<Action sr="act76" ve="7">
 			<code>38</code>
 		</Action>
-		<Action sr="act75" ve="7">
+		<Action sr="act77" ve="7">
 			<code>344</code>
 			<label>check if tasker settings is installed</label>
 			<se>false</se>
@@ -19280,7 +19220,7 @@ return new String [] {"false", ""};</Str>
 			<Str sr="arg1" ve="3">com.joaomgcd.taskersettings</Str>
 			<Str sr="arg2" ve="3">%tasker_setting_app</Str>
 		</Action>
-		<Action sr="act76" ve="7">
+		<Action sr="act78" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<label>set flag values for tasker settings app to "not_installed". so tasker settings way is not used</label>
@@ -19292,7 +19232,7 @@ return new String [] {"false", ""};</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act77" ve="7">
+		<Action sr="act79" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%TASKER_HELPER_FOR_DATA_TOGGLE</Str>
 			<Str sr="arg1" ve="3">not_installed</Str>
@@ -19302,7 +19242,13 @@ return new String [] {"false", ""};</Str>
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act78" ve="7">
+		<Action sr="act8" ve="7">
+			<code>348</code>
+			<Int sr="arg0" val="6"/>
+			<Str sr="arg1" ve="3"/>
+			<Str sr="arg2" ve="3">%PHONE_LOCK_SET</Str>
+		</Action>
+		<Action sr="act80" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%TASKER_HELPER_FOR_BT_TOGGLE</Str>
 			<Str sr="arg1" ve="3">not_installed</Str>
@@ -19312,7 +19258,7 @@ return new String [] {"false", ""};</Str>
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act79" ve="7">
+		<Action sr="act81" ve="7">
 			<code>130</code>
 			<Str sr="arg0" ve="3">Screen State Based Msg</Str>
 			<Int sr="arg1">
@@ -19328,33 +19274,16 @@ return new String [] {"false", ""};</Str>
 			<Int sr="arg8" val="0"/>
 			<Int sr="arg9" val="0"/>
 		</Action>
-		<Action sr="act8" ve="7">
-			<code>547</code>
-			<Str sr="arg0" ve="3">%device_booted</Str>
-			<Str sr="arg1" ve="3">%par1</Str>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-			<Int sr="arg4" val="0"/>
-			<Int sr="arg5" val="3"/>
-			<Int sr="arg6" val="1"/>
-			<ConditionList sr="if">
-				<Condition sr="c0" ve="3">
-					<lhs>%par1</lhs>
-					<op>12</op>
-					<rhs></rhs>
-				</Condition>
-			</ConditionList>
-		</Action>
-		<Action sr="act80" ve="7">
+		<Action sr="act82" ve="7">
 			<code>137</code>
 			<on>false</on>
 			<Int sr="arg0" val="0"/>
 			<Str sr="arg1" ve="3"/>
 		</Action>
-		<Action sr="act81" ve="7">
+		<Action sr="act83" ve="7">
 			<code>38</code>
 		</Action>
-		<Action sr="act82" ve="7">
+		<Action sr="act84" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%EASER_PKG</Str>
 			<Str sr="arg1" ve="3">ryey.easer</Str>
@@ -19364,7 +19293,7 @@ return new String [] {"false", ""};</Str>
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act83" ve="7">
+		<Action sr="act85" ve="7">
 			<code>547</code>
 			<label>start of ease install check</label>
 			<Str sr="arg0" ve="3">%EASER_INSTALLED</Str>
@@ -19375,14 +19304,14 @@ return new String [] {"false", ""};</Str>
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act84" ve="7">
+		<Action sr="act86" ve="7">
 			<code>344</code>
 			<se>false</se>
 			<Int sr="arg0" val="8"/>
 			<Str sr="arg1" ve="3">%EASER_PKG</Str>
 			<Str sr="arg2" ve="3">%easer</Str>
 		</Action>
-		<Action sr="act85" ve="7">
+		<Action sr="act87" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<label>when easer beta app check fails</label>
@@ -19394,7 +19323,7 @@ return new String [] {"false", ""};</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act86" ve="7">
+		<Action sr="act88" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%EASER_PKG</Str>
 			<Str sr="arg1" ve="3">ryey.easer.beta</Str>
@@ -19404,7 +19333,7 @@ return new String [] {"false", ""};</Str>
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act87" ve="7">
+		<Action sr="act89" ve="7">
 			<code>135</code>
 			<Int sr="arg0" val="0"/>
 			<Int sr="arg1">
@@ -19419,14 +19348,20 @@ return new String [] {"false", ""};</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act88" ve="7">
+		<Action sr="act9" ve="7">
+			<code>348</code>
+			<Int sr="arg0" val="5"/>
+			<Str sr="arg1" ve="3"/>
+			<Str sr="arg2" ve="3">%PHONE_LOCKED</Str>
+		</Action>
+		<Action sr="act90" ve="7">
 			<code>549</code>
 			<Str sr="arg0" ve="3">%EASER_PKG</Str>
 			<Int sr="arg1" val="0"/>
 			<Int sr="arg2" val="0"/>
 			<Int sr="arg3" val="0"/>
 		</Action>
-		<Action sr="act89" ve="7">
+		<Action sr="act91" ve="7">
 			<code>43</code>
 			<ConditionList sr="if">
 				<Condition sr="c0" ve="3">
@@ -19436,19 +19371,7 @@ return new String [] {"false", ""};</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act9" ve="7">
-			<code>37</code>
-			<coll>false</coll>
-			<label>flag values set at boot or at import</label>
-			<ConditionList sr="if">
-				<Condition sr="c0" ve="3">
-					<lhs>%device_booted</lhs>
-					<op>2</op>
-					<rhs>true</rhs>
-				</Condition>
-			</ConditionList>
-		</Action>
-		<Action sr="act90" ve="7">
+		<Action sr="act92" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%EASER_INSTALLED</Str>
 			<Str sr="arg1" ve="3">yes</Str>
@@ -19458,11 +19381,11 @@ return new String [] {"false", ""};</Str>
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act91" ve="7">
+		<Action sr="act93" ve="7">
 			<code>38</code>
 			<label>end of easer install check</label>
 		</Action>
-		<Action sr="act92" ve="7">
+		<Action sr="act94" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<label>set flag values for tasker settings app to tell the workflow if tasker settings way can/is to be used when no root for cellular data</label>
@@ -19474,7 +19397,7 @@ return new String [] {"false", ""};</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act93" ve="7">
+		<Action sr="act95" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<ConditionList sr="if">
@@ -19485,7 +19408,7 @@ return new String [] {"false", ""};</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act94" ve="7">
+		<Action sr="act96" ve="7">
 			<code>433</code>
 			<se>false</se>
 			<Int sr="arg0" val="2"/>
@@ -19493,7 +19416,7 @@ return new String [] {"false", ""};</Str>
 				<Vals sr="val"/>
 			</Bundle>
 		</Action>
-		<Action sr="act95" ve="7">
+		<Action sr="act97" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<ConditionList sr="if">
@@ -19504,7 +19427,7 @@ return new String [] {"false", ""};</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act96" ve="7">
+		<Action sr="act98" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%TASKER_HELPER_FOR_DATA_TOGGLE</Str>
 			<Str sr="arg1" ve="3">err</Str>
@@ -19514,22 +19437,12 @@ return new String [] {"false", ""};</Str>
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act97" ve="7">
+		<Action sr="act99" ve="7">
 			<code>549</code>
 			<Str sr="arg0" ve="3">%errmsg</Str>
 			<Int sr="arg1" val="0"/>
 			<Int sr="arg2" val="0"/>
 			<Int sr="arg3" val="0"/>
-		</Action>
-		<Action sr="act98" ve="7">
-			<code>549</code>
-			<Str sr="arg0" ve="3">%err</Str>
-			<Int sr="arg1" val="0"/>
-			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="0"/>
-		</Action>
-		<Action sr="act99" ve="7">
-			<code>43</code>
 		</Action>
 	</Task>
 </TaskerData>
