@@ -11,6 +11,8 @@
 * sanitizes links (from youtube, instagram & google for now) copied to clipboard & calls the intent resolver with the sanitized clipboard data as the payload
 * autoset bluetooth settings when device is disconnected and or when obd apps are in use 
 * toggle auto-brightness when using the flashlight 
+* camera-based ambient light detection that auto-toggles torch
+* Wake-on-LAN trigger through Automate
 
 ## What each Tasker profiles do
 ##### 1. <b>workflow base & entry point. stuff profiles here can be used to initiate/start the workflow & be used as a common entrypoint for implicit intents to trigger the profiles/tasks/actions</b> [profile ordering](#this-is-the-ordering-in-which-i-keep-the-profiles-in-tasker-to-make-maintainability-&-sensibility-relatively-easier-than-the-mixup-order-you-get-when-you-import-the-project-&-unfortunately-there's-no-option-to-preserve-the-profile-ordering)
@@ -47,7 +49,7 @@
 * `Fg Net Flags Set (Optional)` - Same as Fg Net Flags Set except the user will be prompted for if WAN has to be enabled/disabled which (un)sets the same flags by the `Fg Net Flags Set` profile AND an `FG_NET_APP_OPT` to nonet, var is cleared in 15 seconds of being out of the app, when `Fg Net Flags Set` profile is active or when wan is already available, which the user will be prompted again if all of the aforementioned conditions are unsatisfied. <b>(just flag setting for `Net Set` & `Net Unset` profiles)</b>
 * `Fg Net Flags Unset` - set stats as global variable(s) to disable wan connectivity for when net requiring apps are not running in the foreground. There's a delay of 15 seconds for the `Fg Net Flags Set` profile to be active which if it isn't, the global var `%APP_NET` is to `no` which satisfies one of the `set variable` context's conditions from the `Net Unset` profile. <b>(just flag setting for `Net Set` & `Net Unset` profiles)</b>
 * `Bg Net (Un)Set` - set/unset stats as global variable(s) to toggle WAN connectivity. Now limited to downloading & navigation. Actions 2 to 7 are disabled in case there are cases that require rendering the profile to be inactive but setting it in the autonotification context would render either a hassle or impossible. same reason as to why a there's a disabled action that enables said profile in the exit task. enable said actions if such a case occurs. <b>(just flag setting for `Net Set` & `Net Unset` profiles)</b>
-* `Hotspot Autoset Stuff` - when hotspot is set, disables all wan related profiles (in case one wants to change stuff at will)
+* `Hotspot Autoset Stuff` - when hotspot is set or USB tethering is active, disables all wan related profiles (in case one wants to change stuff at will)
 * `Net Set` - toggle wan connectivity based on global var.s values set from `Fg Net Flags Set`, `Fg Net Flags Unset`, `Bg Net (Un)Set`, `Work Profile Set` or `VPN state` profiles. if value is enabled, WAN connectivity is enabled, if disabled then WAN connectivity is disabled. (this is where the WAN connectivity toggling happens)
 * `Net Set (User)` - disables all wan TOGGLING/IFACE SWITCHING PROFILES when user enables any wan connectivity while no wan managing profiles are active or have performed actions that DON'T trigger said wan managing profiles to be active (`Net Set`, `Wan Check Switch`, `Ping Test` ,`Net Unset`, `Net Src Disconnected Switch`). enables said disabled profiles when this profile is inactive. this for when user wants to manage WAN connectivity
 * `Net Src Disconnected Switch` - switch to data when wifi gets disconnected when a net needing app is running (foreground/background)
@@ -60,7 +62,7 @@
 ##### 5. <b>Map settings</b>
 * `Map Fg Flags Set` - sets `%FG_MAP` and related flags when a map app is in the foreground, and runs `Fg Map Actions`
 * `Map Fg Flags Unset` - sets `%FG_MAP` to `no` when map apps leave the foreground
-* `Map Bg Flags (Un)Set` - same purpose as `Map Fg Flags (Un)Set` but for apps in background <b>(just flag setting for `Map (Un)Set` profile)</b>
+* `Map Bg Flags (Un)Set` - same purpose as `Map Fg Flags Set`/`Unset` but for apps in background <b>(just flag setting for `Map (Un)Set` profile)</b>
 * `Map Routing` - sets `%NAV_ROUTING`, `%APP_NET` and `%BG_NET` to `yes` when navigation starts
 * `Map Net Flags Unset` - during navigation, waits up to 20 seconds, then clears the net flags unless a foreground net or map profile activates
 * `Map Net Flags Set` - restores the net flags from `%FG_MAP`/`%BG_MAP` and re-enables `Fg Net Flags Set` and `Bg Net (Un)Set`
@@ -134,8 +136,8 @@
 5. `WAKE_UP_NUM` - [other stuff](#other-stuff)
 
 ### global vars (more like flags) & what they mean/are meant for...with values that have been used to get the workflow to run
-* `DAY_PART` (day|night) - 6.30 PM > is day & < 6.30 PM is day
-* `LIGHT_PRESENT` (yes|no) - if light sensor picked up the light
+* `DAY_PART` (day|night) - at 6.30 AM set to `day` at 6.15 PM set to `night`
+* `LIGHT_PRESENT` (yes|no) - set from the light sensor, or from the mean brightness of a camera photo
 * `TORCH` (on|off) - torch state
 * `CAMERA_LOCK` (true|false) - if the camera app is in use or the flow is taking a pic
 * `NAV_ROUTING` (yes|no|always) - if net is needed for routing of maps which if yes will disable after a wait timer. if value is always the net source is always enabled
@@ -168,13 +170,13 @@
 * `LOW_POWER_MODE` (enabled|disabled) - value is toggled when low power mode is toggled 
 * `PHONE_LOCK_SET` (true|false) - value is evaluated when screen is off & toggled if phone lock is set (value set by test display action)
 * `PHONE_LOCKED` (true|false) - toggled when phone is locked/unlocked
-* `FG_MAP` (true|false) - value is toggled when a map app is or is not running in the foreground
-* `BG_MAP` (true|false) - same as `FG_MAP` but for background
-* `TTS_ENGINE_VOICE` (default:default|&lt;user set value&gt;|&lt;cleared&gt;) - run by the `TTS Test` task which if a TTS engine is set/configured will use the `default:default` value in the `Engine:Voice` arg of the `say` action (action 1 in the task). Set your working/preffered TTS value here. The `TTS Test` task is also called by the `Lazy workflow initializer` task which is run at boot.
+* `FG_MAP` (yes|no) - value is toggled when a map app is or is not running in the foreground
+* `BG_MAP` (yes|no) - same as `FG_MAP` but for background
+* `SAY_TTS_ENGINE_VOICE` (default:default|&lt;user set value&gt;|&lt;cleared&gt;) - run by the `TTS Test` task which if a TTS engine is set/configured will use the `default:default` value in the `Engine:Voice` arg of the `say` action (action 1 in the task). Set your working/preffered TTS value here. The `TTS Test` task is also called by the `Lazy workflow initializer` task which is run at boot.
 * `WAKE_UP_NUM` (phone number) - stores the number of who needs to be called at a scheduled time set from automate's `Alarmy call` flow (mostly for when one is asked to be "woken up" & you're sound asleep)
 * `WL_HOTSPOT` (enabled|disabled) - wifi hostspot state 
 * `NET_SRC_TOGGLE_COUNT` - keeps a count of number of times WAN src was toggled which if exceeded (4 times) the workflow will prompt the user for if the toggling needs to continue to which if clicked yes will reset the counter back to 0 else will keep the WAN toggling profiles to inactive until ping state says "stable ping" which also resets the WAN switch counter to 0
-* `PROFILE TOGGLE` (running|inactive) - something like a guard of sorts to prevent `Profile Toggle Mgr` profile from being triggered everytime a profile's being toggled by this profile's task
+* `PROFILE_TOGGLE` (running|inactive) - something like a guard of sorts to prevent `Profile Toggle Mgr` profile from being triggered everytime a profile's being toggled by this profile's task
 * `CLIPBOARD_SHARE` (inactive|running) - a guard of sorts to prevent the clipboard profiles from being triggered when the `Sanitized URL Share` task is setting the sanitized/stripped string to the clipboard
 * `TASKER_HELPER_FOR_BT_TOGGLE` - var to check if tasker's bluetooth toggle action works (on non-root devices) wherein the following values will be assigned to it at boot IF the TaskerSettings app is installed. "ui_only", "works", "err". If TaskerSettings app is not installed the var is assigned "not_installed". what each value means
     - ui_only - just toggles the ui. does not affect the setting
@@ -198,7 +200,6 @@
 * `Termux Take Discrete Pic` - Termux alternative (not called by name from any enabled action)
 * `Trigger WoL` - takes a device name, looks it up in `Tasker/projects/wol_devs.json` and sends Wake-on-LAN through Automate
 * `Profile Enablement Bounce` - toggles each listed profile off and on, or on and off, based on its current state
-* `Default Xor Profiles` - picks between native and Automate-based profile pairs and starts the SIM and cellular data check flows
 * `Toggle Profiles` - (this one disables the `Profile Toggle Mgr` profile when running, enables when done), Toggle Data, Toggle Bluetooth, Unset All Alarms - literally what their task names say
 * `Gaming Clock`, `Regular Cpu Clock`, `Low Clock Cpu` - sets the clocks to whatever the user counts/sets as regular, low or performance clocks 
 * `Restart Flow` - stop a flow, then start from a flow beginning (no way to stop a flow beginning)
@@ -211,16 +212,15 @@
 * `Disable Low Power Mode` - enables dev sensors (run by `Toggle Dev Mode sensors` task), disables low power mode & airplane mode if sim is present
 * `TTS Test` - to test if a tts can be used (the say action)
 * `Permission Check` - checks if a requested app is asking for wan, location & or bluetooth connectivity (called by `New App Installed`)
-* `Default Xor Profiles` - runs the `Sim Presence` & `Cellular Data Stat` flow beginnings from `Tasker - settings & states checks.flo` flow, enables 
+* `Default Xor Profiles` - picks between tasker's and Automate-based profile pairs and starts the SIM and cellular data check flows
 * `Profile to Flow Runner` - enable profiles & run automate tasks that those enabled profiles depend on 
 * `Screen State Based Msg` - msg is posted via tts or a toast depending screen or tts state
 * `Screen & Lock State Low Power Profile Toggle` - toggles the low power profiles based on the phone screen lock being set 
-* `Delayed Autobrightness Toggle` - description in `Flashlight State Based Autobrightness` profile
 * `Random Audio Play` - Task to randomly play from a list of audio files fed to it as parmeter
 * `Toggle Dev Mode sensors` - task for toggleing the `disable sensors` dev options qs toggle (won't run without root/shizuku/adb or if tasker helper stat ). the number 9 in the shell actions 3, 6, 7, 11, 14, 15 differs between android versions. [stackexchange reference](#https://android.stackexchange.com/questions/246299/can-sensors-off-developer-options-be-controlled-via-adb)
 * `Sanitized URL Share` - literally what it says with a prompt asking if it's to be shared to which if selected yes the intent sharing that info will invok the app picker. only the below 3 string strippings are done
     - youtube share links matching `?sid.*`
-    - links with google references (copied from google search results)
+    - links with google references (links copied from google search results)
     - instagram links matching `\/\?igsh=.*`
 ### Automate Flows & what they do 
 * `Tasker - Check Set boot stuff.flo` - sets variables, settings, flags & such after boot. Basically an initializer helper of sorts for tasker
@@ -228,7 +228,7 @@
 * `Tasker - Alarmy call.flo` - pick a contact from popup, set a time for the fibre to be paused for, which then sends a broadcast to the `Custom Intent Recvr` profile in tasker enabling `Alarmy Call` &  `Alarmy Call Disable` profiles
 * `Tasker - Battery noise.flo` - plays audio files set by the user at set battery levels. Also invoked by tasker profiles.
     - `Zero Battery` - no battery checks, just, just called by the `Phone Shutdown Audio` profile which just plays set audio files at random
-    - `Plugged in battery full` - if phone is connected & is ONLY taking power, then set audio files will play at random, else (adb, midi, usb-tether etc) just wait until disconnected from usb. Called by `Battery Full Audio Event` when reached full & `Power Connected` profile when not in 3-99 battery level range
+    - `Plugged in battery full` - if phone is connected & is ONLY taking power, then set audio files will play at random, else (adb, midi, usb-tether etc) just wait until disconnected from usb. Called by `Battery Full Audio Event` when reached full.
     - `Battery State` - plays set audios at set battery levels (when plugging in, removing, entering & exiting battery level when charing & dischrging). called by `Battery Audios` profile
 * `Tasker - settings & states checks.flo` - contains 4 flow beginnings & also sends a broadcast to the `Custom Intent Recvr` profile to disable respective profiles
     - `Cellular Data Stat` - sets the `MDATA` global var to "enabled"|"disabled" on cellular data state change sending a custom broadcast (`net.dinglisch.tasker.CELLULAR_DATA`) to the profile `Mobile Data Var Set via Automate`. Disables  `Mobile Data Var Set` on 1st run
@@ -302,10 +302,10 @@
     No Root Screen Off Data Enabled
     ============ Map Set ============
     Map Fg Flags Unset
+    Map Fg Flags Set
     Map Routing
     Map Net Flags Set 
     Map Net Flags Unset
-    Map Fg Flags Set
     Map Bg Flags (Un)Set
     Map (Un)Set
     Map (Un)Set (User)
