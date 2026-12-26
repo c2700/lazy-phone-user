@@ -19,6 +19,7 @@
 
 ##### 2. <b>global var setter profiles for phone settings</b>
 * `wifi var set` - set wifi stats as global variable(s) whenever wifi is toggled (used by the net management profiles)
+* `wifi var Unset` - sets `%WIFI_CONNECTED` to `no` when wifi is not connected
 * `Shizuku Var Set` - set Shizuku Var Set stats as global variable (used by profiles/tasks to check if it's running & then perform actions that require root/shizuku)
 * `VPN state` - set vpn stat as global variable. sure I could have used `VPN_CONNECTED` but that var wasn't available until I used the `VPN Connected` context for this profile
 * `Adb Wifi State Var Set` - set Adb Wifi State stats as global variable (used by the net management profiles)
@@ -30,8 +31,10 @@
 * `Mobile Data Var Set` - set mobile data stats as global variable(s) whenever data is toggled (used by the net management profiles)
 * `Mobile Data Var Set via Automate` - set mobile data stats as global variable(s). (used by the net management profiles but triggered by intents sent from automate. Triggering flow beginning `Cellular Data state` in flow `Tasker - Settings & States Checks`)
 * `Wifi Hotspot State` - set wireless hotspot state via `WIFI_AP_STATE_CHANGED` broadcast
-* `Wifi Hotspot State Via Automate` - same `Wifi Hotspot State` but with automate (Triggering flow beginning `Hotspot state` in flow `Tasker - Settings & States Checks`)
 * `Dev Mode State` - sets global var `%DEV_MODE` to indicate developer mode state
+* `Torch Toggle Var` - sets `%TORCH` to `on` while `%LIGHT_PRESENT` is `no`, otherwise `off`
+* `Day Set` / `Night Set` - set `%DAY_PART` to `day` at 06:30 and `night` at 18:15
+* `Autobrightness - Light Lvl` - auto-brightness on when light is above 20, the screen is on and unlocked, and the torch is off
 
 
 ##### 3. <b>profile for airplane mode based on sim presence</b>
@@ -44,7 +47,7 @@
 * `Fg Net Flags Set (Optional)` - Same as Fg Net Flags Set except the user will be prompted for if WAN has to be enabled/disabled which (un)sets the same flags by the `Fg Net Flags Set` profile AND an `FG_NET_APP_OPT` to nonet, var is cleared in 15 seconds of being out of the app, when `Fg Net Flags Set` profile is active or when wan is already available, which the user will be prompted again if all of the aforementioned conditions are unsatisfied. <b>(just flag setting for `Net Set` & `Net Unset` profiles)</b>
 * `Fg Net Flags Unset` - set stats as global variable(s) to disable wan connectivity for when net requiring apps are not running in the foreground. There's a delay of 15 seconds for the `Fg Net Flags Set` profile to be active which if it isn't, the global var `%APP_NET` is to `no` which satisfies one of the `set variable` context's conditions from the `Net Unset` profile. <b>(just flag setting for `Net Set` & `Net Unset` profiles)</b>
 * `Bg Net (Un)Set` - set/unset stats as global variable(s) to toggle WAN connectivity. Now limited to downloading & navigation. Actions 2 to 7 are disabled in case there are cases that require rendering the profile to be inactive but setting it in the autonotification context would render either a hassle or impossible. same reason as to why a there's a disabled action that enables said profile in the exit task. enable said actions if such a case occurs. <b>(just flag setting for `Net Set` & `Net Unset` profiles)</b>
-* `Wifi Hotspot Autoset Stuff` - when hotspot is set, disables all wan related profiles (in case one wants to change stuff at will)
+* `Hotspot Autoset Stuff` - when hotspot is set, disables all wan related profiles (in case one wants to change stuff at will)
 * `Net Set` - toggle wan connectivity based on global var.s values set from `Fg Net Flags Set`, `Fg Net Flags Unset`, `Bg Net (Un)Set`, `Work Profile Set` or `VPN state` profiles. if value is enabled, WAN connectivity is enabled, if disabled then WAN connectivity is disabled. (this is where the WAN connectivity toggling happens)
 * `Net Set (User)` - disables all wan TOGGLING/IFACE SWITCHING PROFILES when user enables any wan connectivity while no wan managing profiles are active or have performed actions that DON'T trigger said wan managing profiles to be active (`Net Set`, `Wan Check Switch`, `Ping Test` ,`Net Unset`, `Net Src Disconnected Switch`). enables said disabled profiles when this profile is inactive. this for when user wants to manage WAN connectivity
 * `Net Src Disconnected Switch` - switch to data when wifi gets disconnected when a net needing app is running (foreground/background)
@@ -55,9 +58,14 @@
 * `No Root Screen Off Data Enabled` - Task that tells the user to disable data every 10 seconds when screen is locked/off & is not in use until data is disabled (active when root is unavailable or shizuku is not running)
 
 ##### 5. <b>Map settings</b>
-* `Map Fg Flags (Un)Set` - set global variable(s) to be used to toggle settings for maps in foreground <b>(just flag setting for `Map (Un)Set` profile)</b>
+* `Map Fg Flags Set` - sets `%FG_MAP` and related flags when a map app is in the foreground, and runs `Fg Map Actions`
+* `Map Fg Flags Unset` - sets `%FG_MAP` to `no` when map apps leave the foreground
 * `Map Bg Flags (Un)Set` - same purpose as `Map Fg Flags (Un)Set` but for apps in background <b>(just flag setting for `Map (Un)Set` profile)</b>
-* `Map (Un)Set` - toggle map app settings
+* `Map Routing` - sets `%NAV_ROUTING`, `%APP_NET` and `%BG_NET` to `yes` when navigation starts
+* `Map Net Flags Unset` - during navigation, waits up to 20 seconds, then clears the net flags unless a foreground net or map profile activates
+* `Map Net Flags Set` - restores the net flags from `%FG_MAP`/`%BG_MAP` and re-enables `Fg Net Flags Set` and `Bg Net (Un)Set`
+* `Map (Un)Set` - turns on location mode and auto-brightness while a map app is active. On exit, turns them off, clears `%NAV_ROUTING` and bounces the net flag profiles
+* `Map (Un)Set (User)` - turns on location mode and auto-brightness when you enable GPS with no map app active
 
 ##### 6. <b>Bluetooth toggle</b>
 * `OBD2 Bg Flags (Un)Set` - set stats for global variable(s) to be used to toggle settings for set obd2 apps running in background <b>(just flag setting for `Bluetooth Set` profile)</b>
@@ -95,17 +103,21 @@
 * `App Based Enable Dev Mode Flag` - sets global var `%DEV_MODE_TOGGLE` to `enable`
 * `Dev Mode Enable` - Enables developer mode & sets `%DEV_MODE_TOGGLE_FLOW` indicating if the developer toggling flow is running
 * `Dev Mode Disable` - Disables developer mode & sets `%DEV_MODE_TOGGLE_FLOW` indicating if the developer toggling flow is running
-* `Flashlight State Based Autobrightness` - toggle Flashlight & autobrightness will be toggled for 2 seconds
+* `Autobrightness - Flashlight` - turns auto-brightness on with the flashlight. On exit, turns it off after 5 seconds unless `Torch Toggle` or `Autobrightness - Light Lvl` is active
+* `Torch Flag - Light` - in near darkness, starts the Automate orientation check (skipped at night)
+* `Torch Flag - Orientation` - on an orientation event in darkness, picks a camera and measures light from a photo
+* `Torch Flag Face Down` - same light check using the back camera
+* `Torch Flag Unset` - when light returns, sets `%LIGHT_PRESENT` to `yes` and stops the orientation flow
+* `Torch Toggle` - when `%TORCH` is `on`, the phone is unplugged and maps are inactive, toggles the torch and auto-brightness
 
 
 ##### 10. <b>not as an automation usage but something fun to use. Play audios on entering battery ranges & power source plug events within set battery ranges</b>
-* `Shutdown Audio` - play audios at randomly selected from a list of audio files set by the user at shutdown event
+* `Phone Shutdown Audio` - plays a random audio file from your list at shutdown
 * `Unplugged 1 Pcent Battery` - play audio at loop when at 1 percent battery
 * `Unplugged 2 Pcent Battery` - same as `Unplugged 1 Pcent Battery` but at 2 percent battery
 * `Battery Audios` - run the `Battery State` flow beginning when battery's between 3% & 99%. different audios at different battery levels when charger's plugged, pulled, charging & discharging (entry & exit at a battery range). sets `%BATTERY_AUDIOS_RUNNING` val to true (sent by the `Tasker - Battery noise` flo as a check to see if the flow even ran which if not the intent to run the flow is sent until this var is set)
 * `Battery Full Audio Event` - runs a one time set audio set by the user in the profile's `Music Play` & run the `Plugged in Battery full`
-* `Power Connected` - at less than 3 percent battery, on plugging power source run a one time audio set by the user. if at 100% battery run the `Plugged in battery full` from flows
-* `Power Disconnected` - at less than 3 percent battery, on removing power source rus an audio set by the user in an infinite loop until power plugged in or when greater than 3%. if at 100% battery run the `Plugged in battery full` flow
+* `Power Plug Event` - below 3% battery, plays a set audio on plugging in, or random audio on unplugging
 * `Battery Audio Toggle` - any vol/audio stream set to 0 the, the aforementioned battery audio profiles will be disabled & flows will be stopped. exit task enables the profiles which in turns runs the relevant flows
 
 
@@ -122,6 +134,18 @@
 5. `WAKE_UP_NUM` - [other stuff](#other-stuff)
 
 ### global vars (more like flags) & what they mean/are meant for...with values that have been used to get the workflow to run
+* `DAY_PART` (day|night) - 6.30 PM > is day & < 6.30 PM is day
+* `LIGHT_PRESENT` (yes|no) - if light sensor picked up the light
+* `TORCH` (on|off) - torch state
+* `CAMERA_LOCK` (true|false) - if the camera app is in use or the flow is taking a pic
+* `NAV_ROUTING` (yes|no|always) - if net is needed for routing of maps which if yes will disable after a wait timer. if value is always the net source is always enabled
+* `RECENTS_SCREEN` (yes|no) - if on the recents screen
+* `AIRPLANE_BOARDED` - airplane boarding state
+* `NET_SRC` (wifi|mdata) - if the net source is wifi or cellular data
+* `DEV_MODE_SENSORS` (enabled|disabled) - developer mode sensors state
+* `EASER_INSTALLED` (yes|no) - to check if easer is Installed
+* `EASER_PKG` <package name> - easer pkg name (there's easer & easer beta)
+* `EASER_FOR_BT` (working|cleared) - if easer can toggle bluetooth then values is `working` else it is unset/cleared
 * `APP_NET` (yes|no) - value is toggled when a wan connection needing app is or is not in the foreground
 * `BG_NET` (yes|no) - same as `APP_NET` but for background config.ed apps
 * `WORK_PROFILE` (enabled|disabled) - set when work profile is toggled
@@ -169,6 +193,12 @@
 #### Tasks who's Description's given in the profile section with the same name as the task
 `Wan Check Switch`, `Ping Test`, `Net Set`, `Custom Intent`, `Autoread Whatsapp`, `(Un)Set Sim Presence Airplane Mode`, `Bluetooth Unset`, `Redundant Net Src Switch`, `Alarmy Call`
 #### Rest of the task description
+* `Img Light Intensity` - takes a photo and sets `%LIGHT_PRESENT` from its mean brightness, with thresholds based on `%DAY_PART` and `%TORCH`
+* `Automate - Take Discrete Pic` - takes a photo through an Automate flow, guarded by `%CAMERA_LOCK`
+* `Termux Take Discrete Pic` - Termux alternative (not called by name from any enabled action)
+* `Trigger WoL` - takes a device name, looks it up in `Tasker/projects/wol_devs.json` and sends Wake-on-LAN through Automate
+* `Profile Enablement Bounce` - toggles each listed profile off and on, or on and off, based on its current state
+* `Default Xor Profiles` - picks between native and Automate-based profile pairs and starts the SIM and cellular data check flows
 * `Toggle Profiles` - (this one disables the `Profile Toggle Mgr` profile when running, enables when done), Toggle Data, Toggle Bluetooth, Unset All Alarms - literally what their task names say
 * `Gaming Clock`, `Regular Cpu Clock`, `Low Clock Cpu` - sets the clocks to whatever the user counts/sets as regular, low or performance clocks 
 * `Restart Flow` - stop a flow, then start from a flow beginning (no way to stop a flow beginning)
@@ -240,6 +270,7 @@
     VPN state
     Bluetooth Connection Check
     wifi var set
+    wifi var Unset
     Wifi Hotspot State
     Work Profile Set
     Get Recents
@@ -248,6 +279,7 @@
     Mobile Data Var Set via Automate
     (Un)Set Sim Presence Airplane Mode
     (Un)Set Sim Presence Airplane Mode via Automate
+    Torch Toggle Var
     ========= Low Power Mgr =========
     screen Off Low Power
     screen On Locked
@@ -271,10 +303,12 @@
     ============ Map Set ============
     Map Fg Flags Unset
     Map Routing
-    Map Net Flags (Un)Set
+    Map Net Flags Set 
+    Map Net Flags Unset
     Map Fg Flags Set
     Map Bg Flags (Un)Set
     Map (Un)Set
+    Map (Un)Set (User)
     =========== Bluetooth Stuff ========
     OBD2 Fg Flags (Un)Set
     OBD2 Bg Flags (Un)Set
@@ -288,7 +322,7 @@
     Unplugged 1 Pcent Battery
     Unplugged 2 Pcent Battery
     Battery Audios
-    Battery Full Audio
+    Battery Full Audio Event
     ============= Others =============
     Email Auto Sync (Un)Set
     Alarmy Call
@@ -302,5 +336,13 @@
     Alarm Vol Auto Set
     Autoread Whatsapp
     Airplane Boarding
-    Flashlight State Based Autobrightness
+    Autobrightness - Flashlight
+    Autobrightness - Light Lvl
+    Torch Flag - Light
+    Torch Flag Unset
+    Torch Flag - Orientation
+    Torch Flag Face Down
+    Torch Toggle
+    Day Set
+    Night Set
     Bottom "Buffer" Profile. Not To Be Used
