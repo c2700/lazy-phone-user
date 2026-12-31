@@ -2,7 +2,7 @@
 	<Profile sr="prof11" ve="2">
 		<cdate>1792707107532</cdate>
 		<clp>true</clp>
-		<edate>1797589013647</edate>
+		<edate>1798507142439</edate>
 		<flags>8</flags>
 		<id>11</id>
 		<mid0>12</mid0>
@@ -15,6 +15,7 @@
 			<code>165</code>
 			<ConditionList sr="if">
 				<bool0>And</bool0>
+				<bool1>And</bool1>
 				<Condition sr="c0" ve="3">
 					<lhs>%LIGHT</lhs>
 					<op>6</op>
@@ -24,6 +25,11 @@
 					<lhs>%PACTIVE</lhs>
 					<op>3</op>
 					<rhs>*Map (Un)Set*</rhs>
+				</Condition>
+				<Condition sr="c2" ve="3">
+					<lhs>%DAY_PART</lhs>
+					<op>2</op>
+					<rhs>night</rhs>
 				</Condition>
 			</ConditionList>
 		</State>
@@ -36,7 +42,7 @@
 	<Profile sr="prof127" ve="2">
 		<cdate>1795404586208</cdate>
 		<clp>true</clp>
-		<edate>1797589077959</edate>
+		<edate>1798507119456</edate>
 		<flags>8</flags>
 		<id>127</id>
 		<mid0>289</mid0>
@@ -599,7 +605,6 @@ When
 		<edate>1794632382643</edate>
 		<flags>8</flags>
 		<id>150</id>
-		<limit>true</limit>
 		<mid0>57</mid0>
 		<nme>App Based Disable Dev Mode Flag</nme>
 		<State sr="con0" ve="2">
@@ -631,7 +636,7 @@ When
 	<Profile sr="prof151" ve="2">
 		<cdate>1792707107474</cdate>
 		<clp>true</clp>
-		<edate>1797588937995</edate>
+		<edate>1798573790231</edate>
 		<flags>8</flags>
 		<id>151</id>
 		<mid0>78</mid0>
@@ -669,7 +674,7 @@ When
 	<Profile sr="prof152" ve="2">
 		<cdate>1792707107474</cdate>
 		<clp>true</clp>
-		<edate>1797973321510</edate>
+		<edate>1798524651464</edate>
 		<flags>8</flags>
 		<id>152</id>
 		<mid0>82</mid0>
@@ -938,7 +943,7 @@ When
 	<Profile sr="prof161" ve="2">
 		<cdate>1792707107485</cdate>
 		<clp>true</clp>
-		<edate>1794975351968</edate>
+		<edate>1798507555594</edate>
 		<flags>8</flags>
 		<id>161</id>
 		<mid0>72</mid0>
@@ -1047,7 +1052,7 @@ When
 	<Profile sr="prof163" ve="2">
 		<cdate>1792707107490</cdate>
 		<clp>true</clp>
-		<edate>1796938546965</edate>
+		<edate>1798507583902</edate>
 		<flags>8</flags>
 		<id>163</id>
 		<mid0>136</mid0>
@@ -1156,7 +1161,7 @@ Current clipboard URI (could be image or something else)&lt;/_array_net.dinglisc
 	<Profile sr="prof167" ve="2">
 		<cdate>1792707107494</cdate>
 		<clp>true</clp>
-		<edate>1797673592817</edate>
+		<edate>1798505172492</edate>
 		<flags>8</flags>
 		<id>167</id>
 		<mid0>40</mid0>
@@ -1219,7 +1224,7 @@ Current clipboard URI (could be image or something else)&lt;/_array_net.dinglisc
 	<Profile sr="prof169" ve="2">
 		<cdate>1792707107494</cdate>
 		<clp>true</clp>
-		<edate>1797249702018</edate>
+		<edate>1798573783646</edate>
 		<flags>8</flags>
 		<id>169</id>
 		<mid0>115</mid0>
@@ -1530,7 +1535,7 @@ When
 	<Profile sr="prof171" ve="2">
 		<cdate>1792707107494</cdate>
 		<clp>true</clp>
-		<edate>1798040821608</edate>
+		<edate>1798524661913</edate>
 		<flags>8</flags>
 		<id>171</id>
 		<mid0>85</mid0>
@@ -2004,7 +2009,7 @@ When
 	<Profile sr="prof186" ve="2">
 		<cdate>1792707107506</cdate>
 		<clp>true</clp>
-		<edate>1797178708730</edate>
+		<edate>1798524692470</edate>
 		<flags>8</flags>
 		<id>186</id>
 		<mid0>112</mid0>
@@ -2484,7 +2489,7 @@ Notes:
 	<Profile sr="prof221" ve="2">
 		<cdate>1792707107510</cdate>
 		<clp>true</clp>
-		<edate>1794975833770</edate>
+		<edate>1798544626282</edate>
 		<flags>8</flags>
 		<id>221</id>
 		<mid0>102</mid0>
@@ -2561,7 +2566,7 @@ Could be 'classic', 'le', 'dual' or 'unknown'&lt;/_array_net.dinglisch.android.t
 	<Profile sr="prof224" ve="2">
 		<cdate>1792707107510</cdate>
 		<clp>true</clp>
-		<edate>1797588929575</edate>
+		<edate>1798591471627</edate>
 		<flags>8</flags>
 		<id>224</id>
 		<mid0>121</mid0>
@@ -2890,7 +2895,7 @@ WifiAPITestActivity</label9>
 	<Profile sr="prof239" ve="2">
 		<cdate>1792707107532</cdate>
 		<clp>true</clp>
-		<edate>1796371553862</edate>
+		<edate>1798591527348</edate>
 		<flags>8</flags>
 		<id>239</id>
 		<mid0>340</mid0>
@@ -2932,7 +2937,7 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 	<Profile sr="prof240" ve="2">
 		<cdate>1792707107532</cdate>
 		<clp>true</clp>
-		<edate>1796181517370</edate>
+		<edate>1798570525386</edate>
 		<flags>8</flags>
 		<id>240</id>
 		<mid0>267</mid0>
@@ -3017,7 +3022,7 @@ Has Focus
 	<Profile sr="prof244" ve="2">
 		<cdate>1792707107532</cdate>
 		<clp>true</clp>
-		<edate>1797229550237</edate>
+		<edate>1798507125991</edate>
 		<flags>8</flags>
 		<id>244</id>
 		<mid0>260</mid0>
@@ -3348,7 +3353,6 @@ Text
 		<edate>1791982837315</edate>
 		<flags>8</flags>
 		<id>255</id>
-		<limit>true</limit>
 		<mid0>41</mid0>
 		<nme>Dev Mode State</nme>
 		<Event sr="con0" ve="2">
@@ -3445,7 +3449,7 @@ Text
 	<Profile sr="prof258" ve="2">
 		<cdate>1792707107545</cdate>
 		<clp>true</clp>
-		<edate>1794632385388</edate>
+		<edate>1798524733841</edate>
 		<flags>8</flags>
 		<id>258</id>
 		<mid0>138</mid0>
@@ -3569,7 +3573,7 @@ Text
 	<Profile sr="prof291" ve="2">
 		<cdate>1792707107532</cdate>
 		<clp>true</clp>
-		<edate>1797952274664</edate>
+		<edate>1798399482162</edate>
 		<flags>8</flags>
 		<id>291</id>
 		<mid0>292</mid0>
@@ -3711,7 +3715,7 @@ Text
 	<Profile sr="prof31" ve="2">
 		<cdate>1792707107494</cdate>
 		<clp>true</clp>
-		<edate>1797673219038</edate>
+		<edate>1798505168895</edate>
 		<flags>8</flags>
 		<id>31</id>
 		<mid0>345</mid0>
@@ -3793,7 +3797,7 @@ Text
 	<Profile sr="prof359" ve="2">
 		<cdate>1792707107467</cdate>
 		<clp>true</clp>
-		<edate>1798297620654</edate>
+		<edate>1798311745449</edate>
 		<flags>8</flags>
 		<id>359</id>
 		<mid0>360</mid0>
@@ -3810,8 +3814,7 @@ Text
 				<Condition sr="c1" ve="3">
 					<lhs>%PACTIVE</lhs>
 					<op>2</op>
-					<rhs>*Profile Active
-Map (Un)Set*</rhs>
+					<rhs>*Map (Un)Set*</rhs>
 				</Condition>
 			</ConditionList>
 		</State>
@@ -3859,11 +3862,11 @@ Map (Un)Set*</rhs>
 		<id>a01beb86-ef05-4b14-ba9b-3bb33d85e8f5</id>
 		<name>Lazy User</name>
 		<pids>219,297,244,127,11,352,291,6,290,161,163,164,148,149,186,151,169,224,170,153,204,152,154,155,156,157,158,159,160,162,165,166,31,167,171,145,346,359,146,173,205,168,172,174,175,176,203,206,211,212,213,214,215,216,217,218,220,221,222,223,225,226,227,228,229,230,240,239,231,232,233,234,235,242,247,248,250,245,246,302,249,251,253,255,252,150,258,259,257,256,3,262,269</pids>
-		<tids>46,53,63,95,101,110,39,17,23,25,34,35,44,48,70,73,74,83,85,86,88,92,97,99,100,106,107,112,123,128,129,136,137,144,10,305,354,321,104,26,5,40,68,54,294,21,78,138,60,114,22,8,108,265,89,47,51,18,134,295,36,125,50,61,93,62,76,55,42,130,121,81,96,122,72,91,37,289,340,49,16,131,27,58,141,271,126,43,82,33,75,263,260,94,132,345,360,14,38,57,66,142,77,293,12,71,350,353,80,311,24,28,59,115,98,52,267,124,20,139,41,56,109,135,4,140,116,119,133,111,120,87,65,19,261,113,90,102,292,105,299,69,103,45,64,29,79,84,67,118,117</tids>
+		<tids>46,53,63,95,101,110,39,17,23,25,34,35,44,48,70,73,74,83,85,86,88,92,97,99,100,106,107,112,123,128,129,136,137,144,10,305,354,321,45,87,138,134,93,135,55,68,49,265,114,119,47,141,60,115,142,77,80,33,8,89,311,113,82,51,94,293,78,140,108,79,5,292,50,90,14,57,71,59,54,67,42,43,125,24,4,12,18,105,37,267,40,72,117,21,116,28,289,299,29,261,56,58,19,132,26,122,121,36,109,27,131,118,22,104,271,360,102,84,124,98,62,126,66,345,353,16,96,340,91,133,111,295,38,69,65,130,294,52,350,81,64,61,103,263,260,20,139,76,120,41,75</tids>
 	</Project>
 	<Task sr="task10">
 		<cdate>1794889059661</cdate>
-		<edate>1797248261200</edate>
+		<edate>1798504852253</edate>
 		<id>10</id>
 		<nme>Img Light Intensity</nme>
 		<pri>100</pri>
@@ -4968,7 +4971,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 	</Task>
 	<Task sr="task102">
 		<cdate>1759618008133</cdate>
-		<edate>1794975833770</edate>
+		<edate>1798544613815</edate>
 		<id>102</id>
 		<pri>6</pri>
 		<Action sr="act0" ve="7">
@@ -6507,7 +6510,7 @@ Percentage representing the measured battery state of health (remaining estimate
 	</Task>
 	<Task sr="task115">
 		<cdate>1759612460120</cdate>
-		<edate>1797249422073</edate>
+		<edate>1798569069054</edate>
 		<id>115</id>
 		<pri>6</pri>
 		<rty>1</rty>
@@ -6773,7 +6776,7 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 	</Task>
 	<Task sr="task12">
 		<cdate>1794841085558</cdate>
-		<edate>1797589013647</edate>
+		<edate>1798310952015</edate>
 		<id>12</id>
 		<pri>100</pri>
 		<Action sr="act0" ve="7">
@@ -6946,7 +6949,7 @@ return !side.isEmpty() ? side : face;</Str>
 	</Task>
 	<Task sr="task121">
 		<cdate>1759612559032</cdate>
-		<edate>1797588917397</edate>
+		<edate>1798591471627</edate>
 		<id>121</id>
 		<pri>100</pri>
 		<rty>1</rty>
@@ -6968,16 +6971,43 @@ return !side.isEmpty() ? side : face;</Str>
 			<Int sr="arg9" val="0"/>
 		</Action>
 		<Action sr="act1" ve="7">
-			<code>30</code>
-			<Int sr="arg0">
-				<var>500</var>
-			</Int>
+			<code>35</code>
+			<Int sr="arg0" val="0"/>
 			<Int sr="arg1" val="1"/>
 			<Int sr="arg2" val="0"/>
 			<Int sr="arg3" val="0"/>
 			<Int sr="arg4" val="0"/>
+			<ConditionList sr="if">
+				<bool0>Or</bool0>
+				<Condition sr="c0" ve="3">
+					<lhs>%APP_CTX_INVISIBLE_FG_NET_UNSET_PKG</lhs>
+					<op>12</op>
+					<rhs></rhs>
+				</Condition>
+				<Condition sr="c1" ve="3">
+					<lhs>%qtime</lhs>
+					<op>7</op>
+					<rhs>2</rhs>
+				</Condition>
+			</ConditionList>
 		</Action>
 		<Action sr="act10" ve="7">
+			<code>37</code>
+			<ConditionList sr="if">
+				<bool0>And</bool0>
+				<Condition sr="c0" ve="3">
+					<lhs>%qtime</lhs>
+					<op>6</op>
+					<rhs>%pause_time</rhs>
+				</Condition>
+				<Condition sr="c1" ve="3">
+					<lhs>%RECENTS_SCREEN</lhs>
+					<op>2</op>
+					<rhs>yes</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act11" ve="7">
 			<code>35</code>
 			<Int sr="arg0" val="0"/>
 			<Int sr="arg1" val="1"/>
@@ -6992,7 +7022,7 @@ return !side.isEmpty() ? side : face;</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act11" ve="7">
+		<Action sr="act12" ve="7">
 			<code>890</code>
 			<Str sr="arg0" ve="3">%pause_time</Str>
 			<Int sr="arg1">
@@ -7000,7 +7030,7 @@ return !side.isEmpty() ? side : face;</Str>
 			</Int>
 			<Int sr="arg2" val="0"/>
 		</Action>
-		<Action sr="act12" ve="7">
+		<Action sr="act13" ve="7">
 			<code>135</code>
 			<Int sr="arg0" val="0"/>
 			<Int sr="arg1">
@@ -7008,13 +7038,13 @@ return !side.isEmpty() ? side : face;</Str>
 			</Int>
 			<Str sr="arg2" ve="3"/>
 		</Action>
-		<Action sr="act13" ve="7">
-			<code>38</code>
-		</Action>
 		<Action sr="act14" ve="7">
 			<code>38</code>
 		</Action>
 		<Action sr="act15" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act16" ve="7">
 			<code>30</code>
 			<Int sr="arg0" val="0"/>
 			<Int sr="arg1" val="2"/>
@@ -7022,7 +7052,7 @@ return !side.isEmpty() ? side : face;</Str>
 			<Int sr="arg3" val="0"/>
 			<Int sr="arg4" val="0"/>
 		</Action>
-		<Action sr="act16" ve="7">
+		<Action sr="act17" ve="7">
 			<code>137</code>
 			<Int sr="arg0" val="0"/>
 			<Str sr="arg1" ve="3"/>
@@ -7034,7 +7064,7 @@ return !side.isEmpty() ? side : face;</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act17" ve="7">
+		<Action sr="act18" ve="7">
 			<code>548</code>
 			<Str sr="arg0" ve="3">Unset fg net app flags</Str>
 			<Int sr="arg1" val="0"/>
@@ -7053,7 +7083,7 @@ return !side.isEmpty() ? side : face;</Str>
 			<Str sr="arg8" ve="3"/>
 			<Int sr="arg9" val="1"/>
 		</Action>
-		<Action sr="act18" ve="7">
+		<Action sr="act19" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%APP_NET</Str>
 			<Str sr="arg1" ve="3">no</Str>
@@ -7063,12 +7093,24 @@ return !side.isEmpty() ? side : face;</Str>
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act19" ve="7">
+		<Action sr="act2" ve="7">
+			<code>137</code>
+			<Int sr="arg0" val="0"/>
+			<Str sr="arg1" ve="3"/>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%APP_CTX_INVISIBLE_FG_NET_UNSET_PKG</lhs>
+					<op>12</op>
+					<rhs></rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act20" ve="7">
 			<code>159</code>
 			<Str sr="arg0" ve="3">Net Unset</Str>
 			<Int sr="arg1" val="1"/>
 		</Action>
-		<Action sr="act2" ve="7">
+		<Action sr="act3" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%pause_time</Str>
 			<Str sr="arg1" ve="3">10</Str>
@@ -7091,7 +7133,7 @@ return !side.isEmpty() ? side : face;</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act3" ve="7">
+		<Action sr="act4" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<ConditionList sr="if">
@@ -7102,7 +7144,7 @@ return !side.isEmpty() ? side : face;</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act4" ve="7">
+		<Action sr="act5" ve="7">
 			<code>35</code>
 			<Int sr="arg0" val="0"/>
 			<Int sr="arg1" val="1"/>
@@ -7117,10 +7159,10 @@ return !side.isEmpty() ? side : face;</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act5" ve="7">
+		<Action sr="act6" ve="7">
 			<code>38</code>
 		</Action>
-		<Action sr="act6" ve="7">
+		<Action sr="act7" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<ConditionList sr="if">
@@ -7143,7 +7185,7 @@ return !side.isEmpty() ? side : face;</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act7" ve="7">
+		<Action sr="act8" ve="7">
 			<code>130</code>
 			<Str sr="arg0" ve="3">Screen State Based Msg</Str>
 			<Int sr="arg1">
@@ -7166,7 +7208,7 @@ return !side.isEmpty() ? side : face;</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act8" ve="7">
+		<Action sr="act9" ve="7">
 			<code>35</code>
 			<Int sr="arg0" val="0"/>
 			<Int sr="arg1" val="1"/>
@@ -7199,22 +7241,6 @@ return !side.isEmpty() ? side : face;</Str>
 					<rhs>true</rhs>
 				</Condition>
 				<Condition sr="c4" ve="3">
-					<lhs>%RECENTS_SCREEN</lhs>
-					<op>2</op>
-					<rhs>yes</rhs>
-				</Condition>
-			</ConditionList>
-		</Action>
-		<Action sr="act9" ve="7">
-			<code>37</code>
-			<ConditionList sr="if">
-				<bool0>And</bool0>
-				<Condition sr="c0" ve="3">
-					<lhs>%qtime</lhs>
-					<op>6</op>
-					<rhs>%pause_time</rhs>
-				</Condition>
-				<Condition sr="c1" ve="3">
 					<lhs>%RECENTS_SCREEN</lhs>
 					<op>2</op>
 					<rhs>yes</rhs>
@@ -7919,7 +7945,7 @@ Percentage representing the measured battery state of health (remaining estimate
 	</Task>
 	<Task sr="task136">
 		<cdate>1737079191529</cdate>
-		<edate>1796815130755</edate>
+		<edate>1798507569659</edate>
 		<id>136</id>
 		<nme>Disable Low Power Mode</nme>
 		<pri>6</pri>
@@ -8744,7 +8770,7 @@ The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker
 	</Task>
 	<Task sr="task17">
 		<cdate>1781439351752</cdate>
-		<edate>1796801997116</edate>
+		<edate>1798507583902</edate>
 		<id>17</id>
 		<nme>Screen &amp; Lock State Low Power Profile Toggle</nme>
 		<Action sr="act0" ve="7">
@@ -9878,7 +9904,7 @@ return String.join(",", pi.requestedPermissions).replaceAll("android\\.permissio
 	</Task>
 	<Task sr="task25">
 		<cdate>1780852022642</cdate>
-		<edate>1795985501339</edate>
+		<edate>1798395349799</edate>
 		<id>25</id>
 		<nme>Screen State Based Msg</nme>
 		<pc>use say or flash based on screen &amp; or lock state to post msgs</pc>
@@ -10052,7 +10078,7 @@ return String.join(",", pi.requestedPermissions).replaceAll("android\\.permissio
 	</Task>
 	<Task sr="task260">
 		<cdate>1794089989186</cdate>
-		<edate>1797229550237</edate>
+		<edate>1798399492230</edate>
 		<id>260</id>
 		<pri>6</pri>
 		<Action sr="act0" ve="7">
@@ -10183,7 +10209,7 @@ return String.join(",", pi.requestedPermissions).replaceAll("android\\.permissio
 	</Task>
 	<Task sr="task267">
 		<cdate>1794340930330</cdate>
-		<edate>1795950608100</edate>
+		<edate>1798570525386</edate>
 		<id>267</id>
 		<pri>6</pri>
 		<rty>1</rty>
@@ -10199,6 +10225,7 @@ return String.join(",", pi.requestedPermissions).replaceAll("android\\.permissio
 		</Action>
 		<Action sr="act1" ve="7">
 			<code>1040876951</code>
+			<se>false</se>
 			<Bundle sr="arg0">
 				<Vals sr="val">
 					<AppPackage>com.android.launcher3</AppPackage>
@@ -10291,11 +10318,6 @@ Only available if you select &amp;lt;b&amp;gt;Continue Task After Error&amp;lt;/
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act4" ve="7">
-			<code>137</code>
-			<Int sr="arg0" val="0"/>
-			<Str sr="arg1" ve="3"/>
-		</Action>
 	</Task>
 	<Task sr="task27">
 		<cdate>1790969597502</cdate>
@@ -10364,7 +10386,7 @@ Only available if you select &amp;lt;b&amp;gt;Continue Task After Error&amp;lt;/
 	</Task>
 	<Task sr="task289">
 		<cdate>1795404590495</cdate>
-		<edate>1797589077959</edate>
+		<edate>1798401940082</edate>
 		<id>289</id>
 		<pri>100</pri>
 		<Action sr="act0" ve="7">
@@ -11010,11 +11032,55 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 	</Task>
 	<Task sr="task321">
 		<cdate>1796867352475</cdate>
-		<edate>1798119525218</edate>
+		<edate>1798704387822</edate>
 		<id>321</id>
 		<nme>Trigger WoL</nme>
 		<pri>100</pri>
 		<Action sr="act0" ve="7">
+			<code>37</code>
+			<coll>false</coll>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%WIFII</lhs>
+					<op>2</op>
+					<rhs>*SCAN*</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act1" ve="7">
+			<code>559</code>
+			<Str sr="arg0" ve="3">Wifi not connected to run wake-on-lan</Str>
+			<Str sr="arg1" ve="3">default:default</Str>
+			<Int sr="arg2" val="3"/>
+			<Int sr="arg3" val="5"/>
+			<Int sr="arg4" val="5"/>
+			<Int sr="arg5" val="1"/>
+			<Int sr="arg6" val="0"/>
+			<Int sr="arg7" val="0"/>
+		</Action>
+		<Action sr="act10" ve="7">
+			<code>877</code>
+			<label>Tasker - Trigger WoL</label>
+			<Str sr="arg0" ve="3">com.llamalab.automate.intent.action.START_FLOW</Str>
+			<Int sr="arg1" val="1"/>
+			<Str sr="arg2" ve="3"/>
+			<Str sr="arg3" ve="3">%AUTOMATE_WOL</Str>
+			<Str sr="arg4" ve="3">mac: %wol_dev_mac</Str>
+			<Str sr="arg5" ve="3">ssid: %ssid</Str>
+			<Str sr="arg6" ve="3"/>
+			<Str sr="arg7" ve="3">com.llamalab.automate</Str>
+			<Str sr="arg8" ve="3"/>
+			<Int sr="arg9" val="1"/>
+		</Action>
+		<Action sr="act2" ve="7">
+			<code>137</code>
+			<Int sr="arg0" val="0"/>
+			<Str sr="arg1" ve="3"/>
+		</Action>
+		<Action sr="act3" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act4" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%wol_dev_name</Str>
 			<Str sr="arg1" ve="3">%par1</Str>
@@ -11024,23 +11090,57 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act1" ve="7">
+		<Action sr="act5" ve="7">
 			<code>417</code>
 			<Str sr="arg0" ve="3">Tasker/projects/wol_devs.json</Str>
 			<Str sr="arg1" ve="3">%mac_ls</Str>
 			<Int sr="arg2" val="0"/>
 		</Action>
-		<Action sr="act2" ve="7">
+		<Action sr="act6" ve="7">
+			<code>432</code>
+			<Bundle sr="arg0">
+				<Vals sr="val">
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES>&lt;StringArray sr=""&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;%ni_active_capabilities()
+Active Network Capabilities
+Capabilities of the network. One or more of mms, supl, dun, fota, ims, cbs, wifi_p2p, ia, rcs, xcap, eims, not_metered, internet, not_restricted, trusted, not_vpn, validated, captive_portal, not_roaming, foreground, not_congested, not_suspended, oem_paid, mcx, partial_connectivity&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES1&gt;%ni_active_dhcp_gateway_v4
+Active Network DHCP Gateway (Router) IP Address v4
+&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES1&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES2&gt;%ni_active_full_info_json
+Active Network Full Info JSON
+A JSON structure with every available info about the active network. All fields here are subject to change with each Android version.&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES2&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES3&gt;%ni_active_ip_v4
+Active Network IP Address v4
+&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES3&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES4&gt;%ni_active_ips_v6()
+Active Network IP Addresses v6
+&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES4&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES5&gt;%ni_active_types()
+Active Network Types
+Type of network. One or more of cellular, wifi, bluetooth, ethernet, vpn, wifi_aware, lowpan, usb&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES5&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES6&gt;%ni_active_wifi_link_speed
+Active Wifi Link Speed
+&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES6&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES7&gt;%ni_active_wifi_mac
+Active Wifi MAC Address
+&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES7&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES8&gt;%ni_active_wifi_ssid
+Active Wifi SSID
+&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES8&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES9&gt;%ni_active_wifi_signal_strength
+Active Wifi Signal Strength
+&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES9&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES10&gt;%ni_other_full_info_json
+Other Networks Full Info JSON
+A JSON structure with every available info about the networks that are not active. All fields here are subject to change with each Android version.&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES10&gt;&lt;/StringArray&gt;</net.dinglisch.android.tasker.RELEVANT_VARIABLES>
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>[Ljava.lang.String;</net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>
+				</Vals>
+			</Bundle>
+			<Int sr="arg1" val="0"/>
+		</Action>
+		<Action sr="act7" ve="7">
 			<code>129</code>
 			<se>false</se>
 			<Str sr="arg0" ve="3">var mac_ls_json = JSON.parse(mac_ls);
 
-setLocal("wol_dev_mac", mac_ls_json[wol_dev_name]);</Str>
+setLocal("wol_dev_mac", mac_ls_json[wol_dev_name]["mac"]);
+
+setLocal("ssid", mac_ls_json[wol_dev_name]["ssid"]);</Str>
 			<Str sr="arg1" ve="3"/>
 			<Int sr="arg2" val="1"/>
 			<Int sr="arg3" val="45"/>
 		</Action>
-		<Action sr="act3" ve="7">
+		<Action sr="act8" ve="7">
 			<code>598</code>
 			<Str sr="arg0" ve="3">%wol_dev_name</Str>
 			<Str sr="arg1" ve="3">_</Str>
@@ -11051,9 +11151,9 @@ setLocal("wol_dev_mac", mac_ls_json[wol_dev_name]);</Str>
 			<Int sr="arg6" val="1"/>
 			<Str sr="arg7" ve="3"/>
 		</Action>
-		<Action sr="act4" ve="7">
+		<Action sr="act9" ve="7">
 			<code>559</code>
-			<Str sr="arg0" ve="3">Sent Wake-on-Lan trigger to %wol_dev_name</Str>
+			<Str sr="arg0" ve="3">Attempting to send Wake-on-Lan signal to %wol_dev_name</Str>
 			<Str sr="arg1" ve="3">default:default</Str>
 			<Int sr="arg2" val="3"/>
 			<Int sr="arg3" val="5"/>
@@ -11061,20 +11161,6 @@ setLocal("wol_dev_mac", mac_ls_json[wol_dev_name]);</Str>
 			<Int sr="arg5" val="1"/>
 			<Int sr="arg6" val="0"/>
 			<Int sr="arg7" val="0"/>
-		</Action>
-		<Action sr="act5" ve="7">
-			<code>877</code>
-			<label>Tasker - Trigger WoL</label>
-			<Str sr="arg0" ve="3">com.llamalab.automate.intent.action.START_FLOW</Str>
-			<Int sr="arg1" val="1"/>
-			<Str sr="arg2" ve="3"/>
-			<Str sr="arg3" ve="3">%AUTOMATE_WOL</Str>
-			<Str sr="arg4" ve="3">%par1</Str>
-			<Str sr="arg5" ve="3"/>
-			<Str sr="arg6" ve="3"/>
-			<Str sr="arg7" ve="3">com.llamalab.automate</Str>
-			<Str sr="arg8" ve="3"/>
-			<Int sr="arg9" val="1"/>
 		</Action>
 	</Task>
 	<Task sr="task33">
@@ -11155,11 +11241,22 @@ setLocal("wol_dev_mac", mac_ls_json[wol_dev_name]);</Str>
 	</Task>
 	<Task sr="task340">
 		<cdate>1796371550490</cdate>
-		<edate>1796371553862</edate>
+		<edate>1798591527348</edate>
 		<id>340</id>
 		<pri>6</pri>
 		<Action sr="act0" ve="7">
 			<code>547</code>
+			<Str sr="arg0" ve="3">%APP_CTX_INVISIBLE_FG_NET_UNSET_PKG</Str>
+			<Str sr="arg1" ve="3">waiting</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act1" ve="7">
+			<code>547</code>
+			<on>false</on>
 			<Str sr="arg0" ve="3">%RECENTS_SCREEN</Str>
 			<Str sr="arg1" ve="3">no</Str>
 			<Int sr="arg2" val="0"/>
@@ -11168,38 +11265,78 @@ setLocal("wol_dev_mac", mac_ls_json[wol_dev_name]);</Str>
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act1" ve="7">
+		<Action sr="act2" ve="7">
 			<code>417</code>
+			<on>false</on>
 			<Str sr="arg0" ve="3">Tasker/projects/app_ctx_invisible_apps_for_fg_unset_profile.txt</Str>
 			<Str sr="arg1" ve="3">%fcontnt</Str>
 			<Int sr="arg2" val="1"/>
 		</Action>
-		<Action sr="act2" ve="7">
+		<Action sr="act3" ve="7">
 			<code>123</code>
+			<on>false</on>
 			<se>false</se>
 			<Str sr="arg0" ve="3">grep -i %app_package &lt;&lt;&lt; "%fcontnt" | grep -iv '#'</Str>
 			<Int sr="arg1" val="1"/>
 			<Int sr="arg2" val="0"/>
-			<Str sr="arg3" ve="3">%output</Str>
+			<Str sr="arg3" ve="3">%APP_CTX_INVISIBLE_FG_NET_UNSET_PKG</Str>
 			<Str sr="arg4" ve="3">%errs</Str>
 			<Str sr="arg5" ve="3"/>
 			<Int sr="arg6" val="1"/>
 			<Int sr="arg7" val="0"/>
 			<Int sr="arg8" val="0"/>
 		</Action>
-		<Action sr="act3" ve="7">
+		<Action sr="act4" ve="7">
+			<code>123</code>
+			<se>false</se>
+			<Str sr="arg0" ve="3">grep -i %app_package /sdcard/Tasker/projects/app_ctx_invisible_apps_for_fg_unset_profile.txt | grep -iv "#"</Str>
+			<Int sr="arg1" val="1"/>
+			<Int sr="arg2" val="0"/>
+			<Str sr="arg3" ve="3">%APP_CTX_INVISIBLE_FG_NET_UNSET_PKG</Str>
+			<Str sr="arg4" ve="3">%errs</Str>
+			<Str sr="arg5" ve="3"/>
+			<Int sr="arg6" val="1"/>
+			<Int sr="arg7" val="0"/>
+			<Int sr="arg8" val="0"/>
+		</Action>
+		<Action sr="act5" ve="7">
 			<code>549</code>
 			<Str sr="arg0" ve="3">%APP_CTX_INVISIBLE_FG_NET_UNSET_PKG</Str>
 			<Int sr="arg1" val="0"/>
 			<Int sr="arg2" val="0"/>
 			<Int sr="arg3" val="0"/>
 			<ConditionList sr="if">
+				<bool0>Or</bool0>
 				<Condition sr="c0" ve="3">
-					<lhs>%output</lhs>
-					<op>13</op>
+					<lhs>%errs</lhs>
+					<op>12</op>
 					<rhs></rhs>
 				</Condition>
+				<Condition sr="c1" ve="3">
+					<lhs>%APP_CTX_INVISIBLE_FG_NET_UNSET_PKG</lhs>
+					<op>2</op>
+					<rhs>waiting</rhs>
+				</Condition>
 			</ConditionList>
+		</Action>
+		<Action sr="act6" ve="7">
+			<code>548</code>
+			<Str sr="arg0" ve="3">%errs - %APP_CTX_INVISIBLE_FG_NET_UNSET_PKG</Str>
+			<Int sr="arg1" val="0"/>
+			<Str sr="arg10" ve="3"/>
+			<Int sr="arg11" val="1"/>
+			<Int sr="arg12" val="0"/>
+			<Str sr="arg13" ve="3"/>
+			<Int sr="arg14" val="0"/>
+			<Str sr="arg15" ve="3"/>
+			<Int sr="arg2" val="0"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Str sr="arg5" ve="3"/>
+			<Str sr="arg6" ve="3"/>
+			<Str sr="arg7" ve="3"/>
+			<Str sr="arg8" ve="3"/>
+			<Int sr="arg9" val="1"/>
 		</Action>
 	</Task>
 	<Task sr="task345">
@@ -12548,7 +12685,7 @@ setGlobal('sensorprivacy_id',sensorprivacy_id);</Str>
 	</Task>
 	<Task sr="task46">
 		<cdate>1759650620765</cdate>
-		<edate>1798119100391</edate>
+		<edate>1798401878440</edate>
 		<id>46</id>
 		<nme>Wan Check Switch</nme>
 		<pri>100</pri>
@@ -13757,7 +13894,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 		<cdate>1775427384957</cdate>
 		<edate>1797064374872</edate>
 		<id>52</id>
-		<pri>100</pri>
+		<pri>6</pri>
 		<Action sr="act0" ve="7">
 			<code>130</code>
 			<label>disable all networking based profiles</label>
@@ -14234,9 +14371,17 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 	</Task>
 	<Task sr="task54">
 		<cdate>1775316698194</cdate>
-		<edate>1796597096848</edate>
+		<edate>1798573783646</edate>
 		<id>54</id>
 		<Action sr="act0" ve="7">
+			<code>30</code>
+			<Int sr="arg0" val="0"/>
+			<Int sr="arg1" val="1"/>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+		</Action>
+		<Action sr="act1" ve="7">
 			<code>549</code>
 			<Str sr="arg0" ve="3">%FG_NET_APP_NAME</Str>
 			<Int sr="arg1" val="0"/>
@@ -14587,7 +14732,7 @@ Can also be accessed as an array&lt;/_array_net.dinglisch.android.tasker.RELEVAN
 	</Task>
 	<Task sr="task63">
 		<cdate>1657974116786</cdate>
-		<edate>1797766012618</edate>
+		<edate>1798623238530</edate>
 		<id>63</id>
 		<nme>Toggle Data</nme>
 		<pri>100</pri>
@@ -14840,6 +14985,7 @@ Only available if you select &amp;lt;b&amp;gt;Continue Task After Error&amp;lt;/
 		</Action>
 		<Action sr="act18" ve="7">
 			<code>20</code>
+			<se>false</se>
 			<App sr="arg0">
 				<appClass></appClass>
 				<appPkg>%app_package</appPkg>
@@ -14850,12 +14996,18 @@ Only available if you select &amp;lt;b&amp;gt;Continue Task After Error&amp;lt;/
 			<Int sr="arg3" val="0"/>
 		</Action>
 		<Action sr="act19" ve="7">
-			<code>43</code>
+			<code>245</code>
 			<ConditionList sr="if">
+				<bool0>Or</bool0>
 				<Condition sr="c0" ve="3">
-					<lhs>%app_name</lhs>
-					<op>2</op>
-					<rhs>%LAPP</rhs>
+					<lhs>%err</lhs>
+					<op>12</op>
+					<rhs></rhs>
+				</Condition>
+				<Condition sr="c1" ve="3">
+					<lhs>%errmsg</lhs>
+					<op>12</op>
+					<rhs></rhs>
 				</Condition>
 			</ConditionList>
 		</Action>
@@ -14886,15 +15038,25 @@ Only available if you select &amp;lt;b&amp;gt;Continue Task After Error&amp;lt;/
 			</ConditionList>
 		</Action>
 		<Action sr="act20" ve="7">
-			<code>22</code>
+			<code>43</code>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%app_name</lhs>
+					<op>2</op>
+					<rhs>%LAPP</rhs>
+				</Condition>
+			</ConditionList>
 		</Action>
 		<Action sr="act21" ve="7">
-			<code>38</code>
+			<code>22</code>
 		</Action>
 		<Action sr="act22" ve="7">
-			<code>43</code>
+			<code>38</code>
 		</Action>
 		<Action sr="act23" ve="7">
+			<code>43</code>
+		</Action>
+		<Action sr="act24" ve="7">
 			<code>107361459</code>
 			<on>false</on>
 			<Bundle sr="arg0">
@@ -14943,16 +15105,16 @@ Only available if you select &amp;lt;b&amp;gt;Continue Task After Error&amp;lt;/
 			</Int>
 			<Int sr="arg4" val="1"/>
 		</Action>
-		<Action sr="act24" ve="7">
-			<code>245</code>
-		</Action>
 		<Action sr="act25" ve="7">
-			<code>38</code>
+			<code>245</code>
 		</Action>
 		<Action sr="act26" ve="7">
 			<code>38</code>
 		</Action>
 		<Action sr="act27" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act28" ve="7">
 			<code>433</code>
 			<label>toggle data from tasker's action if root, shizuku or tasker settings work</label>
 			<Int sr="arg0" val="2"/>
@@ -16498,7 +16660,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 	</Task>
 	<Task sr="task79">
 		<cdate>1779915466783</cdate>
-		<edate>1798119141411</edate>
+		<edate>1798504779866</edate>
 		<id>79</id>
 		<pri>6</pri>
 		<Action sr="act0" ve="7">
@@ -16687,7 +16849,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 	</Task>
 	<Task sr="task80">
 		<cdate>1775316698194</cdate>
-		<edate>1798248358900</edate>
+		<edate>1798573790231</edate>
 		<id>80</id>
 		<rty>1</rty>
 		<Action sr="act0" ve="7">
@@ -16709,6 +16871,9 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 			<Int sr="arg4" val="0"/>
 		</Action>
 		<Action sr="act10" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act11" ve="7">
 			<code>549</code>
 			<Str sr="arg0" ve="3">%FG_NET_APP_NAME</Str>
 			<Int sr="arg1" val="0"/>
@@ -16728,7 +16893,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act11" ve="7">
+		<Action sr="act12" ve="7">
 			<code>548</code>
 			<on>false</on>
 			<Str sr="arg0" ve="3">Stat - %qtime %pause_time</Str>
@@ -16748,7 +16913,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 			<Str sr="arg8" ve="3"/>
 			<Int sr="arg9" val="1"/>
 		</Action>
-		<Action sr="act12" ve="7">
+		<Action sr="act13" ve="7">
 			<code>35</code>
 			<Int sr="arg0" val="0"/>
 			<Int sr="arg1" val="1"/>
@@ -16787,7 +16952,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act13" ve="7">
+		<Action sr="act14" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<ConditionList sr="if">
@@ -16798,7 +16963,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act14" ve="7">
+		<Action sr="act15" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<ConditionList sr="if">
@@ -16821,14 +16986,14 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act15" ve="7">
+		<Action sr="act16" ve="7">
 			<code>549</code>
 			<Str sr="arg0" ve="3">%FG_NET_APP_OPT</Str>
 			<Int sr="arg1" val="0"/>
 			<Int sr="arg2" val="0"/>
 			<Int sr="arg3" val="0"/>
 		</Action>
-		<Action sr="act16" ve="7">
+		<Action sr="act17" ve="7">
 			<code>548</code>
 			<Str sr="arg0" ve="3">Unset Fg opt net app</Str>
 			<Int sr="arg1" val="1"/>
@@ -16847,13 +17012,26 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 			<Str sr="arg8" ve="3"/>
 			<Int sr="arg9" val="1"/>
 		</Action>
-		<Action sr="act17" ve="7">
-			<code>38</code>
-		</Action>
 		<Action sr="act18" ve="7">
 			<code>38</code>
 		</Action>
 		<Action sr="act19" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act2" ve="7">
+			<code>137</code>
+			<on>false</on>
+			<Int sr="arg0" val="0"/>
+			<Str sr="arg1" ve="3"/>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%APP_CTX_INVISIBLE_FG_NET_UNSET_PKG</lhs>
+					<op>13</op>
+					<rhs>off</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act20" ve="7">
 			<code>548</code>
 			<on>false</on>
 			<Str sr="arg0" ve="3">Clear - %qtime %pause_time</Str>
@@ -16873,18 +17051,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 			<Str sr="arg8" ve="3"/>
 			<Int sr="arg9" val="1"/>
 		</Action>
-		<Action sr="act2" ve="7">
-			<code>37</code>
-			<coll>false</coll>
-			<ConditionList sr="if">
-				<Condition sr="c0" ve="3">
-					<lhs>%RECENTS_SCREEN</lhs>
-					<op>2</op>
-					<rhs>yes</rhs>
-				</Condition>
-			</ConditionList>
-		</Action>
-		<Action sr="act20" ve="7">
+		<Action sr="act21" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<ConditionList sr="if">
@@ -16901,7 +17068,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act21" ve="7">
+		<Action sr="act22" ve="7">
 			<code>35</code>
 			<Int sr="arg0" val="0"/>
 			<Int sr="arg1" val="1"/>
@@ -16916,7 +17083,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act22" ve="7">
+		<Action sr="act23" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%remaining_time</Str>
 			<Str sr="arg1" ve="3">%pause_time</Str>
@@ -16926,7 +17093,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act23" ve="7">
+		<Action sr="act24" ve="7">
 			<code>890</code>
 			<Str sr="arg0" ve="3">%remaining_time</Str>
 			<Int sr="arg1">
@@ -16934,7 +17101,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 			</Int>
 			<Int sr="arg2" val="0"/>
 		</Action>
-		<Action sr="act24" ve="7">
+		<Action sr="act25" ve="7">
 			<code>888</code>
 			<Str sr="arg0" ve="3">%pause_time</Str>
 			<Int sr="arg1">
@@ -16942,7 +17109,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 			</Int>
 			<Int sr="arg2" val="0"/>
 		</Action>
-		<Action sr="act25" ve="7">
+		<Action sr="act26" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%flash_pause_time</Str>
 			<Str sr="arg1" ve="3">%pause_time</Str>
@@ -16952,7 +17119,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act26" ve="7">
+		<Action sr="act27" ve="7">
 			<code>135</code>
 			<Int sr="arg0" val="0"/>
 			<Int sr="arg1">
@@ -16960,10 +17127,21 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 			</Int>
 			<Str sr="arg2" ve="3"/>
 		</Action>
-		<Action sr="act27" ve="7">
+		<Action sr="act28" ve="7">
 			<code>38</code>
 		</Action>
 		<Action sr="act3" ve="7">
+			<code>37</code>
+			<coll>true</coll>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%RECENTS_SCREEN</lhs>
+					<op>2</op>
+					<rhs>yes</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act4" ve="7">
 			<code>35</code>
 			<Int sr="arg0" val="0"/>
 			<Int sr="arg1" val="1"/>
@@ -16978,7 +17156,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act4" ve="7">
+		<Action sr="act5" ve="7">
 			<code>888</code>
 			<Str sr="arg0" ve="3">%pause_time</Str>
 			<Int sr="arg1">
@@ -16986,10 +17164,10 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 			</Int>
 			<Int sr="arg2" val="0"/>
 		</Action>
-		<Action sr="act5" ve="7">
+		<Action sr="act6" ve="7">
 			<code>38</code>
 		</Action>
-		<Action sr="act6" ve="7">
+		<Action sr="act7" ve="7">
 			<code>547</code>
 			<Str sr="arg0" ve="3">%flash_pause_time</Str>
 			<Str sr="arg1" ve="3">%pause_time</Str>
@@ -16999,7 +17177,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 			<Int sr="arg5" val="3"/>
 			<Int sr="arg6" val="1"/>
 		</Action>
-		<Action sr="act7" ve="7">
+		<Action sr="act8" ve="7">
 			<code>37</code>
 			<coll>false</coll>
 			<ConditionList sr="if">
@@ -17010,7 +17188,7 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act8" ve="7">
+		<Action sr="act9" ve="7">
 			<code>548</code>
 			<Str sr="arg0" ve="3">15s to go back to that app or until WAN connection before being prompted</Str>
 			<Int sr="arg1" val="1"/>
@@ -17047,9 +17225,6 @@ The text that was retrieved from the dialog&lt;/_array_net.dinglisch.android.tas
 					<rhs>no</rhs>
 				</Condition>
 			</ConditionList>
-		</Action>
-		<Action sr="act9" ve="7">
-			<code>38</code>
 		</Action>
 	</Task>
 	<Task sr="task81">
@@ -19282,7 +19457,7 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 	</Task>
 	<Task sr="task99">
 		<cdate>1774794130821</cdate>
-		<edate>1797881311341</edate>
+		<edate>1798426406819</edate>
 		<id>99</id>
 		<nme>Lazy Workflow Initializer</nme>
 		<pri>100</pri>
