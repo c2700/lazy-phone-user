@@ -226,6 +226,7 @@
 * `Tasker - Check Set boot stuff.flo` - sets variables, settings, flags & such after boot. Basically an initializer helper of sorts for tasker
 * `Tasker - Airplane boarding.flo` - flow to disable all phone settings that need to disabled on a flight
 * `Tasker - Alarmy call.flo` - pick a contact from popup, set a time for the fibre to be paused for, which then sends a broadcast to the `Custom Intent Recvr` profile in tasker enabling `Alarmy Call` &  `Alarmy Call Disable` profiles
+* `Tasker - WoL` - checks if the phone is in the same network as the mac address recieved via intent from tasker to which the WoL signal will be sent to, which if not will wait until connecting to the mnetwork the mac is connected to
 * `Tasker - Battery noise.flo` - plays audio files set by the user at set battery levels. Also invoked by tasker profiles.
     - `Zero Battery` - no battery checks, just, just called by the `Phone Shutdown Audio` profile which just plays set audio files at random
     - `Plugged in battery full` - if phone is connected & is ONLY taking power, then set audio files will play at random, else (adb, midi, usb-tether etc) just wait until disconnected from usb. Called by `Battery Full Audio Event` when reached full.
